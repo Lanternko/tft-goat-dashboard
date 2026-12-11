@@ -1,17 +1,17 @@
 {
   "title": "TFT-GOAT 行為能力六維儀表板",
-  "generated_at": "2026-12-11 20:26:51 (UTC+8)",
+  "generated_at": "2026-12-11 20:28:13 (UTC+8)",
   "runs": [
     {
       "id": "m2",
       "name": "機器二（5090・多樣性與探索）",
       "status": "進行中",
-      "latest_it": 929,
+      "latest_it": 931,
       "arms": [
         {
           "id": "gen_a",
           "arm_key": "explore_combo",
-          "latest_it": 929,
+          "latest_it": 931,
           "lp_points": [
             {
               "it": 23,
@@ -214,14 +214,14 @@
               "top4_rate": 0.4661
             },
             {
-              "it": 929,
-              "mean_lp": 0.08,
-              "top4_rate": 0.4711
+              "it": 931,
+              "mean_lp": -0.47,
+              "top4_rate": 0.4664
             }
           ],
           "latest_placement": {
-            "mean_lp": 0.95,
-            "top4_rate": 0.4855
+            "mean_lp": 0.19,
+            "top4_rate": 0.475
           },
           "behavior_points": [
             {
@@ -253,74 +253,22 @@
             {
               "it": 97,
               "six_axes": {
-                "overall": 24.4,
+                "overall": 27.1,
                 "axes": {
                   "discipline": {
                     "score": 20.8
                   },
                   "economy": {
-                    "score": 50.8
+                    "score": 49.6
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 16.8
+                    "score": 17.1
                   },
                   "diversity_and_meta": {
-                    "score": 25.0
-                  },
-                  "ceiling_and_read": {
-                    "score": 33.3
-                  }
-                }
-              }
-            },
-            {
-              "it": 193,
-              "six_axes": {
-                "overall": 19.8,
-                "axes": {
-                  "discipline": {
-                    "score": 18.8
-                  },
-                  "economy": {
-                    "score": 44.4
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 19.6
-                  },
-                  "diversity_and_meta": {
-                    "score": 35.9
-                  },
-                  "ceiling_and_read": {
-                    "score": 0.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 287,
-              "six_axes": {
-                "overall": 26.5,
-                "axes": {
-                  "discipline": {
-                    "score": 18.8
-                  },
-                  "economy": {
-                    "score": 51.2
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 21.0
-                  },
-                  "diversity_and_meta": {
-                    "score": 30.5
+                    "score": 37.4
                   },
                   "ceiling_and_read": {
                     "score": 37.5
@@ -329,21 +277,125 @@
               }
             },
             {
-              "it": 380,
+              "it": 193,
               "six_axes": {
-                "overall": 25.1,
+                "overall": 27.3,
                 "axes": {
                   "discipline": {
-                    "score": 19.8
+                    "score": 16.7
                   },
                   "economy": {
-                    "score": 44.9
+                    "score": 56.7
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 27.1
+                    "score": 17.8
+                  },
+                  "diversity_and_meta": {
+                    "score": 35.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 37.5
+                  }
+                }
+              }
+            },
+            {
+              "it": 288,
+              "six_axes": {
+                "overall": 30.7,
+                "axes": {
+                  "discipline": {
+                    "score": 22.9
+                  },
+                  "economy": {
+                    "score": 46.3
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 26.7
+                  },
+                  "diversity_and_meta": {
+                    "score": 47.1
+                  },
+                  "ceiling_and_read": {
+                    "score": 41.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 381,
+              "six_axes": {
+                "overall": 24.4,
+                "axes": {
+                  "discipline": {
+                    "score": 20.8
+                  },
+                  "economy": {
+                    "score": 47.8
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 25.2
+                  },
+                  "diversity_and_meta": {
+                    "score": 19.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 33.3
+                  }
+                }
+              }
+            },
+            {
+              "it": 473,
+              "six_axes": {
+                "overall": 23.1,
+                "axes": {
+                  "discipline": {
+                    "score": 25.0
+                  },
+                  "economy": {
+                    "score": 49.7
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 29.6
+                  },
+                  "diversity_and_meta": {
+                    "score": 34.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 0.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 566,
+              "six_axes": {
+                "overall": 24.6,
+                "axes": {
+                  "discipline": {
+                    "score": 22.9
+                  },
+                  "economy": {
+                    "score": 44.6
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 20.8
                   },
                   "diversity_and_meta": {
                     "score": 34.0
@@ -355,50 +407,24 @@
               }
             },
             {
-              "it": 472,
+              "it": 657,
               "six_axes": {
-                "overall": 31.7,
+                "overall": 21.2,
                 "axes": {
                   "discipline": {
-                    "score": 22.9
-                  },
-                  "economy": {
-                    "score": 49.0
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
                     "score": 19.8
                   },
-                  "diversity_and_meta": {
-                    "score": 33.0
-                  },
-                  "ceiling_and_read": {
-                    "score": 65.2
-                  }
-                }
-              }
-            },
-            {
-              "it": 564,
-              "six_axes": {
-                "overall": 19.7,
-                "axes": {
-                  "discipline": {
-                    "score": 20.8
-                  },
                   "economy": {
-                    "score": 45.7
+                    "score": 47.2
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 24.2
+                    "score": 20.4
                   },
                   "diversity_and_meta": {
-                    "score": 2.7
+                    "score": 15.1
                   },
                   "ceiling_and_read": {
                     "score": 25.0
@@ -407,50 +433,24 @@
               }
             },
             {
-              "it": 656,
+              "it": 749,
               "six_axes": {
-                "overall": 23.6,
-                "axes": {
-                  "discipline": {
-                    "score": 19.8
-                  },
-                  "economy": {
-                    "score": 48.0
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 27.1
-                  },
-                  "diversity_and_meta": {
-                    "score": 13.5
-                  },
-                  "ceiling_and_read": {
-                    "score": 33.3
-                  }
-                }
-              }
-            },
-            {
-              "it": 748,
-              "six_axes": {
-                "overall": 23.3,
+                "overall": 31.4,
                 "axes": {
                   "discipline": {
                     "score": 17.7
                   },
                   "economy": {
-                    "score": 50.6
+                    "score": 44.6
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 29.8
+                    "score": 35.4
                   },
                   "diversity_and_meta": {
-                    "score": 16.6
+                    "score": 65.9
                   },
                   "ceiling_and_read": {
                     "score": 25.0
@@ -459,27 +459,27 @@
               }
             },
             {
-              "it": 929,
+              "it": 931,
               "six_axes": {
-                "overall": 23.8,
+                "overall": 25.0,
                 "axes": {
                   "discipline": {
-                    "score": 18.8
+                    "score": 21.9
                   },
                   "economy": {
-                    "score": 45.3
+                    "score": 49.9
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 26.4
+                    "score": 26.0
                   },
                   "diversity_and_meta": {
-                    "score": 2.4
+                    "score": 16.7
                   },
                   "ceiling_and_read": {
-                    "score": 50.0
+                    "score": 35.4
                   }
                 }
               }
@@ -489,13 +489,13 @@
           "latest_games": 24,
           "name": "高探索經濟＋羈絆組",
           "latest_six_axes": {
-            "overall": 23.8,
+            "overall": 25.0,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 18.8,
+                "score": 21.9,
                 "covered": 4,
                 "total": 4
               },
@@ -503,7 +503,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 45.3,
+                "score": 49.9,
                 "covered": 5,
                 "total": 5
               },
@@ -519,7 +519,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 26.4,
+                "score": 26.0,
                 "covered": 3,
                 "total": 7
               },
@@ -527,7 +527,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 2.4,
+                "score": 16.7,
                 "covered": 3,
                 "total": 5
               },
@@ -535,7 +535,7 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 50.0,
+                "score": 35.4,
                 "covered": 4,
                 "total": 6
               }
@@ -547,7 +547,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 12.875,
+                "value": 10.7083,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -559,7 +559,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 13.4583,
+                "value": 9.6667,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -571,8 +571,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.25,
-                "score": 75.0,
+                "value": 0.125,
+                "score": 87.5,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -595,8 +595,8 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 15.8182,
-                "score": 2.3,
+                "value": 15.75,
+                "score": 3.1,
                 "fmt": "round",
                 "higher_is_better": false,
                 "tip": "越早存到 30 金幣代表前期經濟越穩"
@@ -607,8 +607,8 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 19.0,
-                "score": 20.0,
+                "value": 26.0,
+                "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
                 "tip": "越早存到 50 金幣代表利息滾雪球越快"
@@ -619,7 +619,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.7784,
+                "value": 1.8155,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -631,8 +631,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.7083,
-                "score": 29.2,
+                "value": 0.3333,
+                "score": 66.7,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -643,8 +643,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 3.0,
-                "score": 75.0,
+                "value": 2.4167,
+                "score": 79.9,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -715,7 +715,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.5,
+                "value": 0.125,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -727,8 +727,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.1242,
-                "score": 9.3,
+                "value": 0.0788,
+                "score": 3.6,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -763,8 +763,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.325,
-                "score": 36.7,
+                "value": 0.2951,
+                "score": 32.7,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -787,8 +787,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 8.3333,
-                "score": 33.3,
+                "value": 7.4167,
+                "score": 41.7,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -811,8 +811,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 1.935,
-                "score": 0.0,
+                "value": 2.455,
+                "score": 4.6,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -823,8 +823,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 2.872,
-                "score": 7.3,
+                "value": 4.178,
+                "score": 18.1,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -835,8 +835,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.7083,
-                "score": 0.0,
+                "value": 0.5417,
+                "score": 27.3,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -919,8 +919,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": 0.9705,
-                "score": 100.0,
+                "value": 0.0749,
+                "score": 41.7,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -1398,23 +1398,11 @@
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 7.5,
-                "cur_value": 3.0,
+                "cur_value": 2.4167,
                 "prev_score": 37.5,
-                "cur_score": 75.0,
-                "delta_score": 37.5,
+                "cur_score": 79.9,
+                "delta_score": 42.4,
                 "tip": "4-2 之前克制付費刷牌的程度"
-              },
-              {
-                "key": "four_cost_ap_equip_rate",
-                "label": "4 費法師接裝率",
-                "axis_name": "裝備與高費",
-                "fmt": "pct",
-                "prev_value": 0.0735,
-                "cur_value": 0.325,
-                "prev_score": 3.1,
-                "cur_score": 36.7,
-                "delta_score": 33.6,
-                "tip": "買進 4 費法師後實際幫他配裝的比例"
               },
               {
                 "key": "reroll_buyable_4cost_per_game",
@@ -1422,11 +1410,23 @@
                 "axis_name": "裝備與高費",
                 "fmt": "num2",
                 "prev_value": 14.9167,
-                "cur_value": 8.3333,
+                "cur_value": 7.4167,
                 "prev_score": 0.0,
-                "cur_score": 33.3,
-                "delta_score": 33.3,
+                "cur_score": 41.7,
+                "delta_score": 41.7,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
+              },
+              {
+                "key": "four_cost_ap_equip_rate",
+                "label": "4 費法師接裝率",
+                "axis_name": "裝備與高費",
+                "fmt": "pct",
+                "prev_value": 0.0735,
+                "cur_value": 0.2951,
+                "prev_score": 3.1,
+                "cur_score": 32.7,
+                "delta_score": 29.6,
+                "tip": "買進 4 費法師後實際幫他配裝的比例"
               }
             ],
             "weakest": [
@@ -1435,7 +1435,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 12.875,
+                "cur_value": 10.7083,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -1445,7 +1445,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 13.4583,
+                "cur_value": 9.6667,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -1466,7 +1466,7 @@
         {
           "id": "gen_b",
           "arm_key": "diversity",
-          "latest_it": 929,
+          "latest_it": 931,
           "lp_points": [
             {
               "it": 23,
@@ -1669,14 +1669,14 @@
               "top4_rate": 0.4652
             },
             {
-              "it": 929,
-              "mean_lp": 1.68,
-              "top4_rate": 0.4656
+              "it": 931,
+              "mean_lp": 1.53,
+              "top4_rate": 0.4627
             }
           ],
           "latest_placement": {
-            "mean_lp": 1.71,
-            "top4_rate": 0.4675
+            "mean_lp": 1.64,
+            "top4_rate": 0.465
           },
           "behavior_points": [
             {
@@ -1708,25 +1708,25 @@
             {
               "it": 97,
               "six_axes": {
-                "overall": 31.3,
+                "overall": 21.8,
                 "axes": {
                   "discipline": {
-                    "score": 22.9
+                    "score": 23.9
                   },
                   "economy": {
-                    "score": 53.2
+                    "score": 49.3
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 21.6
+                    "score": 12.0
                   },
                   "diversity_and_meta": {
-                    "score": 41.5
+                    "score": 20.5
                   },
                   "ceiling_and_read": {
-                    "score": 48.5
+                    "score": 25.0
                   }
                 }
               }
@@ -1734,48 +1734,74 @@
             {
               "it": 193,
               "six_axes": {
-                "overall": 23.7,
+                "overall": 21.2,
                 "axes": {
                   "discipline": {
-                    "score": 22.9
+                    "score": 21.9
                   },
                   "economy": {
-                    "score": 41.9
+                    "score": 45.3
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 18.2
+                    "score": 16.6
                   },
                   "diversity_and_meta": {
-                    "score": 34.0
+                    "score": 10.4
                   },
                   "ceiling_and_read": {
-                    "score": 25.0
+                    "score": 33.3
                   }
                 }
               }
             },
             {
-              "it": 287,
+              "it": 288,
               "six_axes": {
-                "overall": 27.4,
+                "overall": 25.4,
                 "axes": {
                   "discipline": {
-                    "score": 23.9
+                    "score": 25.0
                   },
                   "economy": {
-                    "score": 43.3
+                    "score": 62.8
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 26.2
+                    "score": 24.3
                   },
                   "diversity_and_meta": {
-                    "score": 20.9
+                    "score": 40.2
+                  },
+                  "ceiling_and_read": {
+                    "score": 0.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 381,
+              "six_axes": {
+                "overall": 34.7,
+                "axes": {
+                  "discipline": {
+                    "score": 25.0
+                  },
+                  "economy": {
+                    "score": 52.2
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 24.0
+                  },
+                  "diversity_and_meta": {
+                    "score": 57.1
                   },
                   "ceiling_and_read": {
                     "score": 50.0
@@ -1784,119 +1810,93 @@
               }
             },
             {
-              "it": 380,
+              "it": 473,
               "six_axes": {
-                "overall": 26.6,
-                "axes": {
-                  "discipline": {
-                    "score": 25.0
-                  },
-                  "economy": {
-                    "score": 49.7
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 18.5
-                  },
-                  "diversity_and_meta": {
-                    "score": 35.0
-                  },
-                  "ceiling_and_read": {
-                    "score": 31.2
-                  }
-                }
-              }
-            },
-            {
-              "it": 472,
-              "six_axes": {
-                "overall": 27.4,
+                "overall": 25.8,
                 "axes": {
                   "discipline": {
                     "score": 21.9
                   },
                   "economy": {
-                    "score": 59.7
+                    "score": 48.2
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 23.1
+                    "score": 11.4
                   },
                   "diversity_and_meta": {
-                    "score": 18.0
-                  },
-                  "ceiling_and_read": {
-                    "score": 41.7
-                  }
-                }
-              }
-            },
-            {
-              "it": 564,
-              "six_axes": {
-                "overall": 30.2,
-                "axes": {
-                  "discipline": {
-                    "score": 21.9
-                  },
-                  "economy": {
-                    "score": 49.9
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 16.7
-                  },
-                  "diversity_and_meta": {
-                    "score": 42.8
-                  },
-                  "ceiling_and_read": {
-                    "score": 50.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 656,
-              "six_axes": {
-                "overall": 28.5,
-                "axes": {
-                  "discipline": {
-                    "score": 21.9
-                  },
-                  "economy": {
                     "score": 48.4
                   },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 14.9
-                  },
-                  "diversity_and_meta": {
-                    "score": 36.8
-                  },
                   "ceiling_and_read": {
-                    "score": 49.0
+                    "score": 25.0
                   }
                 }
               }
             },
             {
-              "it": 748,
+              "it": 566,
               "six_axes": {
-                "overall": 24.1,
+                "overall": 24.5,
                 "axes": {
                   "discipline": {
-                    "score": 21.9
+                    "score": 20.8
                   },
                   "economy": {
-                    "score": 47.8
+                    "score": 46.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 14.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 40.5
+                  },
+                  "ceiling_and_read": {
+                    "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 657,
+              "six_axes": {
+                "overall": 26.8,
+                "axes": {
+                  "discipline": {
+                    "score": 20.8
+                  },
+                  "economy": {
+                    "score": 46.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 13.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 56.9
+                  },
+                  "ceiling_and_read": {
+                    "score": 23.2
+                  }
+                }
+              }
+            },
+            {
+              "it": 749,
+              "six_axes": {
+                "overall": 22.1,
+                "axes": {
+                  "discipline": {
+                    "score": 19.8
+                  },
+                  "economy": {
+                    "score": 47.5
                   },
                   "pairs_and_traits": {
                     "score": 0.0
@@ -1905,36 +1905,36 @@
                     "score": 7.8
                   },
                   "diversity_and_meta": {
-                    "score": 34.8
+                    "score": 32.4
                   },
                   "ceiling_and_read": {
-                    "score": 32.5
+                    "score": 25.0
                   }
                 }
               }
             },
             {
-              "it": 929,
+              "it": 931,
               "six_axes": {
-                "overall": 21.3,
+                "overall": 29.8,
                 "axes": {
                   "discipline": {
-                    "score": 22.9
+                    "score": 23.9
                   },
                   "economy": {
-                    "score": 50.2
+                    "score": 51.3
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 17.7
+                    "score": 14.8
                   },
                   "diversity_and_meta": {
-                    "score": 12.2
+                    "score": 38.9
                   },
                   "ceiling_and_read": {
-                    "score": 25.0
+                    "score": 50.0
                   }
                 }
               }
@@ -1944,13 +1944,13 @@
           "latest_games": 24,
           "name": "主力多樣性組",
           "latest_six_axes": {
-            "overall": 21.3,
+            "overall": 29.8,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 22.9,
+                "score": 23.9,
                 "covered": 4,
                 "total": 4
               },
@@ -1958,7 +1958,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 50.2,
+                "score": 51.3,
                 "covered": 5,
                 "total": 5
               },
@@ -1974,7 +1974,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 17.7,
+                "score": 14.8,
                 "covered": 3,
                 "total": 7
               },
@@ -1982,7 +1982,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 12.2,
+                "score": 38.9,
                 "covered": 3,
                 "total": 5
               },
@@ -1990,7 +1990,7 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 25.0,
+                "score": 50.0,
                 "covered": 4,
                 "total": 6
               }
@@ -2002,7 +2002,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 8.625,
+                "value": 10.75,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2014,7 +2014,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 12.3333,
+                "value": 14.5833,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2026,8 +2026,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.0833,
-                "score": 91.7,
+                "value": 0.0417,
+                "score": 95.8,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -2038,7 +2038,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.7083,
+                "value": 2.8333,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2050,7 +2050,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 16.375,
+                "value": 16.6818,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -2062,7 +2062,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 23.8571,
+                "value": 23.75,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -2074,7 +2074,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 2.2083,
+                "value": 1.994,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -2086,8 +2086,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.375,
-                "score": 62.5,
+                "value": 0.2083,
+                "score": 79.2,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -2098,8 +2098,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 1.375,
-                "score": 88.5,
+                "value": 2.7083,
+                "score": 77.4,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -2170,7 +2170,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.1667,
+                "value": 0.5,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -2182,8 +2182,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.1263,
-                "score": 9.5,
+                "value": 0.0981,
+                "score": 6.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -2218,8 +2218,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.2632,
-                "score": 28.4,
+                "value": 0.2903,
+                "score": 32.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -2242,8 +2242,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 10.3333,
-                "score": 15.2,
+                "value": 11.2917,
+                "score": 6.4,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -2266,8 +2266,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 2.43,
-                "score": 4.3,
+                "value": 4.154,
+                "score": 21.5,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -2278,8 +2278,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 3.475,
-                "score": 12.3,
+                "value": 5.826,
+                "score": 31.9,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -2290,8 +2290,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.5833,
-                "score": 20.1,
+                "value": 0.3333,
+                "score": 63.2,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -2374,8 +2374,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": -1.0,
-                "score": 0.0,
+                "value": 0.6281,
+                "score": 100.0,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -2848,16 +2848,16 @@
           "diagnostics": {
             "improved": [
               {
-                "key": "pre42_paid_reroll_per_game",
-                "label": "4-2 前付費刷牌（次/局）",
-                "axis_name": "經濟存錢",
-                "fmt": "num2",
-                "prev_value": 8.4167,
-                "cur_value": 1.375,
-                "prev_score": 29.9,
-                "cur_score": 88.5,
-                "delta_score": 58.6,
-                "tip": "4-2 之前克制付費刷牌的程度"
+                "key": "carry_pick_vs_lp_corr",
+                "label": "主力選用與均分相關度",
+                "axis_name": "上限與讀局",
+                "fmt": "corr",
+                "prev_value": -1.0,
+                "cur_value": 0.6281,
+                "prev_score": 0.0,
+                "cur_score": 100.0,
+                "delta_score": 100.0,
+                "tip": "越常選的主力是否真的越容易拿高分"
               },
               {
                 "key": "level_8_plus_rate",
@@ -2872,16 +2872,16 @@
                 "tip": "終局達到 8 人口以上的比例"
               },
               {
-                "key": "four_cost_ap_equip_rate",
-                "label": "4 費法師接裝率",
-                "axis_name": "裝備與高費",
-                "fmt": "pct",
-                "prev_value": 0.0656,
-                "cur_value": 0.2632,
-                "prev_score": 2.1,
-                "cur_score": 28.4,
-                "delta_score": 26.3,
-                "tip": "買進 4 費法師後實際幫他配裝的比例"
+                "key": "pre42_paid_reroll_per_game",
+                "label": "4-2 前付費刷牌（次/局）",
+                "axis_name": "經濟存錢",
+                "fmt": "num2",
+                "prev_value": 8.4167,
+                "cur_value": 2.7083,
+                "prev_score": 29.9,
+                "cur_score": 77.4,
+                "delta_score": 47.5,
+                "tip": "4-2 之前克制付費刷牌的程度"
               }
             ],
             "weakest": [
@@ -2890,7 +2890,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 8.625,
+                "cur_value": 10.75,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -2900,7 +2900,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 12.3333,
+                "cur_value": 14.5833,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -2910,7 +2910,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.7083,
+                "cur_value": 2.8333,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
@@ -2921,7 +2921,7 @@
         {
           "id": "spec",
           "arm_key": "control",
-          "latest_it": 929,
+          "latest_it": 931,
           "lp_points": [
             {
               "it": 23,
@@ -3124,14 +3124,14 @@
               "top4_rate": 0.5517
             },
             {
-              "it": 929,
-              "mean_lp": 5.48,
-              "top4_rate": 0.5644
+              "it": 931,
+              "mean_lp": 5.23,
+              "top4_rate": 0.5555
             }
           ],
           "latest_placement": {
-            "mean_lp": 5.33,
-            "top4_rate": 0.5545
+            "mean_lp": 5.44,
+            "top4_rate": 0.556
           },
           "behavior_points": [
             {
@@ -3163,10 +3163,10 @@
             {
               "it": 97,
               "six_axes": {
-                "overall": 21.6,
+                "overall": 20.0,
                 "axes": {
                   "discipline": {
-                    "score": 17.7
+                    "score": 16.7
                   },
                   "economy": {
                     "score": 43.6
@@ -3175,10 +3175,10 @@
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 15.2
+                    "score": 10.2
                   },
                   "diversity_and_meta": {
-                    "score": 28.0
+                    "score": 24.5
                   },
                   "ceiling_and_read": {
                     "score": 25.0
@@ -3189,10 +3189,192 @@
             {
               "it": 193,
               "six_axes": {
-                "overall": 24.1,
+                "overall": 21.2,
+                "axes": {
+                  "discipline": {
+                    "score": 17.7
+                  },
+                  "economy": {
+                    "score": 47.0
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 16.1
+                  },
+                  "diversity_and_meta": {
+                    "score": 22.0
+                  },
+                  "ceiling_and_read": {
+                    "score": 24.6
+                  }
+                }
+              }
+            },
+            {
+              "it": 288,
+              "six_axes": {
+                "overall": 23.6,
                 "axes": {
                   "discipline": {
                     "score": 21.9
+                  },
+                  "economy": {
+                    "score": 59.1
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 7.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 28.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 381,
+              "six_axes": {
+                "overall": 25.6,
+                "axes": {
+                  "discipline": {
+                    "score": 23.9
+                  },
+                  "economy": {
+                    "score": 49.4
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 16.6
+                  },
+                  "diversity_and_meta": {
+                    "score": 36.0
+                  },
+                  "ceiling_and_read": {
+                    "score": 27.6
+                  }
+                }
+              }
+            },
+            {
+              "it": 473,
+              "six_axes": {
+                "overall": 28.8,
+                "axes": {
+                  "discipline": {
+                    "score": 19.8
+                  },
+                  "economy": {
+                    "score": 61.6
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 12.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 33.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 46.1
+                  }
+                }
+              }
+            },
+            {
+              "it": 566,
+              "six_axes": {
+                "overall": 25.7,
+                "axes": {
+                  "discipline": {
+                    "score": 19.8
+                  },
+                  "economy": {
+                    "score": 43.3
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 18.7
+                  },
+                  "diversity_and_meta": {
+                    "score": 34.2
+                  },
+                  "ceiling_and_read": {
+                    "score": 38.4
+                  }
+                }
+              }
+            },
+            {
+              "it": 657,
+              "six_axes": {
+                "overall": 27.1,
+                "axes": {
+                  "discipline": {
+                    "score": 18.8
+                  },
+                  "economy": {
+                    "score": 48.1
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 25.8
+                  },
+                  "diversity_and_meta": {
+                    "score": 25.9
+                  },
+                  "ceiling_and_read": {
+                    "score": 44.2
+                  }
+                }
+              }
+            },
+            {
+              "it": 749,
+              "six_axes": {
+                "overall": 25.2,
+                "axes": {
+                  "discipline": {
+                    "score": 25.0
+                  },
+                  "economy": {
+                    "score": 44.2
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 14.1
+                  },
+                  "diversity_and_meta": {
+                    "score": 18.0
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 931,
+              "six_axes": {
+                "overall": 23.0,
+                "axes": {
+                  "discipline": {
+                    "score": 25.0
                   },
                   "economy": {
                     "score": 50.2
@@ -3201,195 +3383,13 @@
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 6.8
+                    "score": 5.2
                   },
                   "diversity_and_meta": {
-                    "score": 40.4
+                    "score": 32.8
                   },
                   "ceiling_and_read": {
                     "score": 25.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 287,
-              "six_axes": {
-                "overall": 17.4,
-                "axes": {
-                  "discipline": {
-                    "score": 22.9
-                  },
-                  "economy": {
-                    "score": 46.8
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 4.3
-                  },
-                  "diversity_and_meta": {
-                    "score": 5.6
-                  },
-                  "ceiling_and_read": {
-                    "score": 25.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 380,
-              "six_axes": {
-                "overall": 21.9,
-                "axes": {
-                  "discipline": {
-                    "score": 20.8
-                  },
-                  "economy": {
-                    "score": 50.8
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 17.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 21.2
-                  },
-                  "ceiling_and_read": {
-                    "score": 21.4
-                  }
-                }
-              }
-            },
-            {
-              "it": 472,
-              "six_axes": {
-                "overall": 21.7,
-                "axes": {
-                  "discipline": {
-                    "score": 23.9
-                  },
-                  "economy": {
-                    "score": 56.6
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 5.6
-                  },
-                  "diversity_and_meta": {
-                    "score": 19.3
-                  },
-                  "ceiling_and_read": {
-                    "score": 25.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 564,
-              "six_axes": {
-                "overall": 21.3,
-                "axes": {
-                  "discipline": {
-                    "score": 18.8
-                  },
-                  "economy": {
-                    "score": 48.9
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 11.4
-                  },
-                  "diversity_and_meta": {
-                    "score": 24.0
-                  },
-                  "ceiling_and_read": {
-                    "score": 25.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 656,
-              "six_axes": {
-                "overall": 23.0,
-                "axes": {
-                  "discipline": {
-                    "score": 19.8
-                  },
-                  "economy": {
-                    "score": 47.6
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 23.4
-                  },
-                  "diversity_and_meta": {
-                    "score": 28.7
-                  },
-                  "ceiling_and_read": {
-                    "score": 18.4
-                  }
-                }
-              }
-            },
-            {
-              "it": 748,
-              "six_axes": {
-                "overall": 28.3,
-                "axes": {
-                  "discipline": {
-                    "score": 22.9
-                  },
-                  "economy": {
-                    "score": 52.5
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 20.0
-                  },
-                  "diversity_and_meta": {
-                    "score": 31.2
-                  },
-                  "ceiling_and_read": {
-                    "score": 43.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 929,
-              "six_axes": {
-                "overall": 34.9,
-                "axes": {
-                  "discipline": {
-                    "score": 23.9
-                  },
-                  "economy": {
-                    "score": 46.9
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 17.7
-                  },
-                  "diversity_and_meta": {
-                    "score": 20.7
-                  },
-                  "ceiling_and_read": {
-                    "score": 100.0
                   }
                 }
               }
@@ -3399,13 +3399,13 @@
           "latest_games": 24,
           "name": "通用對照組",
           "latest_six_axes": {
-            "overall": 34.9,
+            "overall": 23.0,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 23.9,
+                "score": 25.0,
                 "covered": 4,
                 "total": 4
               },
@@ -3413,7 +3413,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 46.9,
+                "score": 50.2,
                 "covered": 5,
                 "total": 5
               },
@@ -3429,7 +3429,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 17.7,
+                "score": 5.2,
                 "covered": 3,
                 "total": 7
               },
@@ -3437,7 +3437,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 20.7,
+                "score": 32.8,
                 "covered": 3,
                 "total": 5
               },
@@ -3445,8 +3445,8 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 100.0,
-                "covered": 1,
+                "score": 25.0,
+                "covered": 4,
                 "total": 6
               }
             },
@@ -3457,7 +3457,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 7.0417,
+                "value": 9.1667,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -3469,7 +3469,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 12.875,
+                "value": 14.2917,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -3481,8 +3481,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.0417,
-                "score": 95.8,
+                "value": 0.0,
+                "score": 100.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -3505,7 +3505,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 17.1364,
+                "value": 17.2381,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -3517,7 +3517,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 23.25,
+                "value": 24.0,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -3529,7 +3529,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.5238,
+                "value": 1.994,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -3541,8 +3541,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.5,
-                "score": 50.0,
+                "value": 0.2917,
+                "score": 70.8,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -3553,8 +3553,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 1.875,
-                "score": 84.4,
+                "value": 2.375,
+                "score": 80.2,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -3625,7 +3625,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.0,
+                "value": 0.75,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -3637,8 +3637,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.1069,
-                "score": 7.1,
+                "value": 0.0986,
+                "score": 6.1,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -3673,8 +3673,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.2444,
-                "score": 25.9,
+                "value": 0.1207,
+                "score": 9.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -3697,8 +3697,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 9.7917,
-                "score": 20.1,
+                "value": 12.9167,
+                "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -3721,8 +3721,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 3.787,
-                "score": 17.9,
+                "value": 3.197,
+                "score": 12.0,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -3733,8 +3733,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 4.038,
-                "score": 17.0,
+                "value": 6.502,
+                "score": 37.5,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -3745,8 +3745,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.5417,
-                "score": 27.3,
+                "value": 0.4167,
+                "score": 48.8,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -3793,8 +3793,8 @@
                 "section": "unlocks_and_cap",
                 "key": "level_8_plus_rate",
                 "label": "上 8 人口比例",
-                "value": null,
-                "score": null,
+                "value": 1.0,
+                "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局達到 8 人口以上的比例"
@@ -3805,8 +3805,8 @@
                 "section": "unlocks_and_cap",
                 "key": "final_2star_4cost_rate",
                 "label": "終局二星 4 費比例",
-                "value": null,
-                "score": null,
+                "value": 0.0,
+                "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局場上有至少一隻二星 4 費的比例"
@@ -3817,8 +3817,8 @@
                 "section": "unlocks_and_cap",
                 "key": "final_5cost_rate",
                 "label": "終局五費比例",
-                "value": null,
-                "score": null,
+                "value": 0.0,
+                "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局場上有五費卡的比例"
@@ -3829,8 +3829,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": 1.0,
-                "score": 100.0,
+                "value": -1.0,
+                "score": 0.0,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -4303,40 +4303,40 @@
           "diagnostics": {
             "improved": [
               {
-                "key": "carry_pick_vs_lp_corr",
-                "label": "主力選用與均分相關度",
-                "axis_name": "上限與讀局",
-                "fmt": "corr",
-                "prev_value": -0.1761,
-                "cur_value": 1.0,
-                "prev_score": 13.8,
-                "cur_score": 100.0,
-                "delta_score": 86.2,
-                "tip": "越常選的主力是否真的越容易拿高分"
-              },
-              {
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 7.9583,
-                "cur_value": 1.875,
+                "cur_value": 2.375,
                 "prev_score": 33.7,
-                "cur_score": 84.4,
-                "delta_score": 50.7,
+                "cur_score": 80.2,
+                "delta_score": 46.5,
                 "tip": "4-2 之前克制付費刷牌的程度"
               },
               {
-                "key": "four_cost_ap_equip_rate",
-                "label": "4 費法師接裝率",
-                "axis_name": "裝備與高費",
-                "fmt": "pct",
-                "prev_value": 0.0735,
-                "cur_value": 0.2444,
-                "prev_score": 3.1,
-                "cur_score": 25.9,
-                "delta_score": 22.8,
-                "tip": "買進 4 費法師後實際幫他配裝的比例"
+                "key": "xp_before_monsters_lost_interest_per_game",
+                "label": "野怪前升等掉息（次/局）",
+                "axis_name": "經濟存錢",
+                "fmt": "num2",
+                "prev_value": 0.6667,
+                "cur_value": 0.2917,
+                "prev_score": 33.3,
+                "cur_score": 70.8,
+                "delta_score": 37.5,
+                "tip": "打野怪前無意義按升等導致掉利息"
+              },
+              {
+                "key": "weaker_equipment_same_copy_per_game",
+                "label": "弱裝同星上場（次/局）",
+                "axis_name": "操作紀律",
+                "fmt": "num2",
+                "prev_value": 0.25,
+                "cur_value": 0.0,
+                "prev_score": 75.0,
+                "cur_score": 100.0,
+                "delta_score": 25.0,
+                "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
               }
             ],
             "weakest": [
@@ -4345,7 +4345,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 7.0417,
+                "cur_value": 9.1667,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -4355,7 +4355,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 12.875,
+                "cur_value": 14.2917,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -4379,12 +4379,12 @@
       "id": "m1",
       "name": "機器一（5090・經濟與羈絆）",
       "status": "進行中",
-      "latest_it": 5,
+      "latest_it": 8,
       "arms": [
         {
           "id": "gen_a",
           "arm_key": "control",
-          "latest_it": 5,
+          "latest_it": 8,
           "lp_points": [
             {
               "it": 1,
@@ -4410,11 +4410,26 @@
               "it": 5,
               "mean_lp": -2.6,
               "top4_rate": 0.41
+            },
+            {
+              "it": 6,
+              "mean_lp": 5.1,
+              "top4_rate": 0.55
+            },
+            {
+              "it": 7,
+              "mean_lp": 1.6,
+              "top4_rate": 0.48
+            },
+            {
+              "it": 8,
+              "mean_lp": -3.2,
+              "top4_rate": 0.42
             }
           ],
           "latest_placement": {
-            "mean_lp": -0.96,
-            "top4_rate": 0.408
+            "mean_lp": -0.16,
+            "top4_rate": 0.4363
           },
           "behavior_points": [
             {
@@ -4446,25 +4461,25 @@
             {
               "it": 2,
               "six_axes": {
-                "overall": 19.5,
+                "overall": 22.9,
                 "axes": {
                   "discipline": {
                     "score": 21.9
                   },
                   "economy": {
-                    "score": 37.4
+                    "score": 40.1
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 2.3
+                    "score": 4.1
                   },
                   "diversity_and_meta": {
-                    "score": 22.1
+                    "score": 21.6
                   },
                   "ceiling_and_read": {
-                    "score": 33.3
+                    "score": 50.0
                   }
                 }
               }
@@ -4472,25 +4487,25 @@
             {
               "it": 3,
               "six_axes": {
-                "overall": 16.9,
+                "overall": 17.5,
                 "axes": {
                   "discipline": {
                     "score": 19.8
                   },
                   "economy": {
-                    "score": 34.9
+                    "score": 49.4
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 5.6
+                    "score": 0.9
                   },
                   "diversity_and_meta": {
-                    "score": 9.5
+                    "score": 10.0
                   },
                   "ceiling_and_read": {
-                    "score": 31.7
+                    "score": 25.0
                   }
                 }
               }
@@ -4498,22 +4513,22 @@
             {
               "it": 4,
               "six_axes": {
-                "overall": 25.3,
+                "overall": 26.0,
                 "axes": {
                   "discipline": {
                     "score": 22.9
                   },
                   "economy": {
-                    "score": 39.2
+                    "score": 39.6
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 3.3
+                    "score": 4.7
                   },
                   "diversity_and_meta": {
-                    "score": 36.7
+                    "score": 39.0
                   },
                   "ceiling_and_read": {
                     "score": 50.0
@@ -4524,13 +4539,13 @@
             {
               "it": 5,
               "six_axes": {
-                "overall": 22.0,
+                "overall": 22.1,
                 "axes": {
                   "discipline": {
                     "score": 25.0
                   },
                   "economy": {
-                    "score": 51.3
+                    "score": 50.6
                   },
                   "pairs_and_traits": {
                     "score": 0.0
@@ -4539,10 +4554,88 @@
                     "score": 0.0
                   },
                   "diversity_and_meta": {
-                    "score": 30.5
+                    "score": 31.7
                   },
                   "ceiling_and_read": {
                     "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 6,
+              "six_axes": {
+                "overall": 18.1,
+                "axes": {
+                  "discipline": {
+                    "score": 18.8
+                  },
+                  "economy": {
+                    "score": 35.7
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 3.8
+                  },
+                  "diversity_and_meta": {
+                    "score": 25.4
+                  },
+                  "ceiling_and_read": {
+                    "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 7,
+              "six_axes": {
+                "overall": 26.1,
+                "axes": {
+                  "discipline": {
+                    "score": 17.7
+                  },
+                  "economy": {
+                    "score": 38.8
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 5.2
+                  },
+                  "diversity_and_meta": {
+                    "score": 45.0
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 8,
+              "six_axes": {
+                "overall": 26.2,
+                "axes": {
+                  "discipline": {
+                    "score": 23.9
+                  },
+                  "economy": {
+                    "score": 49.4
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 3.6
+                  },
+                  "diversity_and_meta": {
+                    "score": 33.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 47.2
                   }
                 }
               }
@@ -4552,13 +4645,13 @@
           "latest_games": 24,
           "name": "通用對照組",
           "latest_six_axes": {
-            "overall": 22.0,
+            "overall": 26.2,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 25.0,
+                "score": 23.9,
                 "covered": 4,
                 "total": 4
               },
@@ -4566,7 +4659,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 51.3,
+                "score": 49.4,
                 "covered": 4,
                 "total": 5
               },
@@ -4582,7 +4675,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 0.0,
+                "score": 3.6,
                 "covered": 3,
                 "total": 7
               },
@@ -4590,7 +4683,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 30.5,
+                "score": 33.3,
                 "covered": 3,
                 "total": 5
               },
@@ -4598,7 +4691,7 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 25.0,
+                "score": 47.2,
                 "covered": 4,
                 "total": 6
               }
@@ -4610,7 +4703,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 44.0833,
+                "value": 31.25,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -4622,7 +4715,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 12.375,
+                "value": 11.25,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -4634,8 +4727,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.0,
-                "score": 100.0,
+                "value": 0.0417,
+                "score": 95.8,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -4646,7 +4739,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.875,
+                "value": 2.7917,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -4658,7 +4751,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 16.6111,
+                "value": 16.25,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -4682,7 +4775,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.9819,
+                "value": 1.9042,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -4694,8 +4787,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.2917,
-                "score": 70.8,
+                "value": 0.4167,
+                "score": 58.3,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -4706,8 +4799,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 7.875,
-                "score": 34.4,
+                "value": 7.2917,
+                "score": 39.2,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -4778,7 +4871,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.2083,
+                "value": 0.0833,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -4790,7 +4883,7 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.04,
+                "value": 0.0417,
                 "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -4826,8 +4919,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.0417,
-                "score": 0.0,
+                "value": 0.0938,
+                "score": 5.8,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -4850,8 +4943,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 13.7083,
-                "score": 0.0,
+                "value": 11.4583,
+                "score": 4.9,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -4874,8 +4967,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 3.216,
-                "score": 12.2,
+                "value": 3.893,
+                "score": 18.9,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -4886,8 +4979,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 6.502,
-                "score": 37.5,
+                "value": 6.727,
+                "score": 39.4,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -4982,8 +5075,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": -1.0,
-                "score": 0.0,
+                "value": 0.5,
+                "score": 88.9,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -5456,6 +5549,18 @@
           "diagnostics": {
             "improved": [
               {
+                "key": "carry_pick_vs_lp_corr",
+                "label": "主力選用與均分相關度",
+                "axis_name": "上限與讀局",
+                "fmt": "corr",
+                "prev_value": 0.0013,
+                "cur_value": 0.5,
+                "prev_score": 33.5,
+                "cur_score": 88.9,
+                "delta_score": 55.4,
+                "tip": "越常選的主力是否真的越容易拿高分"
+              },
+              {
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
                 "axis_name": "多樣與法陣",
@@ -5468,27 +5573,15 @@
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
               },
               {
-                "key": "xp_before_monsters_lost_interest_per_game",
-                "label": "野怪前升等掉息（次/局）",
-                "axis_name": "經濟存錢",
-                "fmt": "num2",
-                "prev_value": 0.5,
-                "cur_value": 0.2917,
-                "prev_score": 50.0,
-                "cur_score": 70.8,
-                "delta_score": 20.8,
-                "tip": "打野怪前無意義按升等導致掉利息"
-              },
-              {
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 10.0417,
-                "cur_value": 7.875,
+                "cur_value": 7.2917,
                 "prev_score": 16.3,
-                "cur_score": 34.4,
-                "delta_score": 18.1,
+                "cur_score": 39.2,
+                "delta_score": 22.9,
                 "tip": "4-2 之前克制付費刷牌的程度"
               }
             ],
@@ -5498,7 +5591,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 44.0833,
+                "cur_value": 31.25,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -5508,7 +5601,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 12.375,
+                "cur_value": 11.25,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -5518,7 +5611,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.875,
+                "cur_value": 2.7917,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
@@ -5529,7 +5622,7 @@
         {
           "id": "gen_b",
           "arm_key": "early_econ",
-          "latest_it": 5,
+          "latest_it": 8,
           "lp_points": [
             {
               "it": 1,
@@ -5555,11 +5648,26 @@
               "it": 5,
               "mean_lp": 4.8,
               "top4_rate": 0.55
+            },
+            {
+              "it": 6,
+              "mean_lp": 3.8,
+              "top4_rate": 0.5
+            },
+            {
+              "it": 7,
+              "mean_lp": 2.8,
+              "top4_rate": 0.5
+            },
+            {
+              "it": 8,
+              "mean_lp": -7.3,
+              "top4_rate": 0.38
             }
           ],
           "latest_placement": {
-            "mean_lp": 0.8,
-            "top4_rate": 0.496
+            "mean_lp": 0.41,
+            "top4_rate": 0.4825
           },
           "behavior_points": [
             {
@@ -5591,74 +5699,22 @@
             {
               "it": 2,
               "six_axes": {
-                "overall": 19.8,
+                "overall": 14.8,
                 "axes": {
                   "discipline": {
-                    "score": 21.9
+                    "score": 19.8
                   },
                   "economy": {
-                    "score": 38.9
+                    "score": 32.0
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 0.9
+                    "score": 0.4
                   },
                   "diversity_and_meta": {
-                    "score": 7.4
-                  },
-                  "ceiling_and_read": {
-                    "score": 50.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 3,
-              "six_axes": {
-                "overall": 25.2,
-                "axes": {
-                  "discipline": {
-                    "score": 22.9
-                  },
-                  "economy": {
-                    "score": 48.5
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 5.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 36.3
-                  },
-                  "ceiling_and_read": {
-                    "score": 38.1
-                  }
-                }
-              }
-            },
-            {
-              "it": 4,
-              "six_axes": {
-                "overall": 21.6,
-                "axes": {
-                  "discipline": {
-                    "score": 20.8
-                  },
-                  "economy": {
-                    "score": 47.8
-                  },
-                  "pairs_and_traits": {
-                    "score": 0.0
-                  },
-                  "tier_and_items": {
-                    "score": 3.7
-                  },
-                  "diversity_and_meta": {
-                    "score": 32.3
+                    "score": 11.5
                   },
                   "ceiling_and_read": {
                     "score": 25.0
@@ -5667,27 +5723,157 @@
               }
             },
             {
-              "it": 5,
+              "it": 3,
               "six_axes": {
-                "overall": 22.8,
+                "overall": 21.5,
                 "axes": {
                   "discipline": {
-                    "score": 17.7
+                    "score": 20.8
                   },
                   "economy": {
-                    "score": 45.6
+                    "score": 50.8
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 3.9
+                    "score": 3.3
                   },
                   "diversity_and_meta": {
-                    "score": 25.9
+                    "score": 15.0
                   },
                   "ceiling_and_read": {
-                    "score": 44.0
+                    "score": 39.2
+                  }
+                }
+              }
+            },
+            {
+              "it": 4,
+              "six_axes": {
+                "overall": 23.4,
+                "axes": {
+                  "discipline": {
+                    "score": 20.8
+                  },
+                  "economy": {
+                    "score": 44.7
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 2.2
+                  },
+                  "diversity_and_meta": {
+                    "score": 22.5
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 5,
+              "six_axes": {
+                "overall": 20.4,
+                "axes": {
+                  "discipline": {
+                    "score": 15.6
+                  },
+                  "economy": {
+                    "score": 46.3
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 4.7
+                  },
+                  "diversity_and_meta": {
+                    "score": 19.8
+                  },
+                  "ceiling_and_read": {
+                    "score": 36.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 6,
+              "six_axes": {
+                "overall": 21.2,
+                "axes": {
+                  "discipline": {
+                    "score": 21.9
+                  },
+                  "economy": {
+                    "score": 44.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 2.5
+                  },
+                  "diversity_and_meta": {
+                    "score": 16.1
+                  },
+                  "ceiling_and_read": {
+                    "score": 42.4
+                  }
+                }
+              }
+            },
+            {
+              "it": 7,
+              "six_axes": {
+                "overall": 20.0,
+                "axes": {
+                  "discipline": {
+                    "score": 22.9
+                  },
+                  "economy": {
+                    "score": 49.0
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 3.1
+                  },
+                  "diversity_and_meta": {
+                    "score": 20.2
+                  },
+                  "ceiling_and_read": {
+                    "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 8,
+              "six_axes": {
+                "overall": 21.6,
+                "axes": {
+                  "discipline": {
+                    "score": 22.9
+                  },
+                  "economy": {
+                    "score": 42.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 6.2
+                  },
+                  "diversity_and_meta": {
+                    "score": 20.5
+                  },
+                  "ceiling_and_read": {
+                    "score": 37.3
                   }
                 }
               }
@@ -5697,13 +5883,13 @@
           "latest_games": 24,
           "name": "前期存錢引導組",
           "latest_six_axes": {
-            "overall": 22.8,
+            "overall": 21.6,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 17.7,
+                "score": 22.9,
                 "covered": 4,
                 "total": 4
               },
@@ -5711,7 +5897,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 45.6,
+                "score": 42.5,
                 "covered": 5,
                 "total": 5
               },
@@ -5727,7 +5913,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 3.9,
+                "score": 6.2,
                 "covered": 3,
                 "total": 7
               },
@@ -5735,7 +5921,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 25.9,
+                "score": 20.5,
                 "covered": 3,
                 "total": 5
               },
@@ -5743,7 +5929,7 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 44.0,
+                "score": 37.3,
                 "covered": 4,
                 "total": 6
               }
@@ -5755,7 +5941,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 40.7917,
+                "value": 29.5417,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -5767,7 +5953,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 13.1667,
+                "value": 14.6667,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -5779,8 +5965,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.2917,
-                "score": 70.8,
+                "value": 0.0833,
+                "score": 91.7,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -5791,7 +5977,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.8333,
+                "value": 3.0,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -5803,7 +5989,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 16.619,
+                "value": 16.8636,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -5815,8 +6001,8 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 21.0,
-                "score": 0.0,
+                "value": 19.6667,
+                "score": 13.3,
                 "fmt": "round",
                 "higher_is_better": false,
                 "tip": "越早存到 50 金幣代表利息滾雪球越快"
@@ -5827,7 +6013,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.6168,
+                "value": 1.8061,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -5839,8 +6025,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.1667,
-                "score": 83.3,
+                "value": 0.5,
+                "score": 50.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -5851,8 +6037,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 6.625,
-                "score": 44.8,
+                "value": 6.125,
+                "score": 49.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -5923,7 +6109,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.4583,
+                "value": 0.0833,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -5935,8 +6121,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.087,
-                "score": 4.6,
+                "value": 0.0628,
+                "score": 1.6,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -5971,8 +6157,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.1029,
-                "score": 7.1,
+                "value": 0.1129,
+                "score": 8.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -5995,8 +6181,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 14.4167,
-                "score": 0.0,
+                "value": 11.0417,
+                "score": 8.7,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -6019,8 +6205,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 4.014,
-                "score": 20.1,
+                "value": 1.938,
+                "score": 0.0,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -6031,8 +6217,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 5.641,
-                "score": 30.3,
+                "value": 6.09,
+                "score": 34.1,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -6127,8 +6313,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": 0.3856,
-                "score": 76.2,
+                "value": 0.1427,
+                "score": 49.2,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -6601,40 +6787,40 @@
           "diagnostics": {
             "improved": [
               {
+                "key": "weaker_equipment_same_copy_per_game",
+                "label": "弱裝同星上場（次/局）",
+                "axis_name": "操作紀律",
+                "fmt": "num2",
+                "prev_value": 0.25,
+                "cur_value": 0.0833,
+                "prev_score": 75.0,
+                "cur_score": 91.7,
+                "delta_score": 16.7,
+                "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
+              },
+              {
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 0.6667,
-                "cur_value": 0.1667,
+                "cur_value": 0.5,
                 "prev_score": 33.3,
-                "cur_score": 83.3,
-                "delta_score": 50.0,
+                "cur_score": 50.0,
+                "delta_score": 16.7,
                 "tip": "打野怪前無意義按升等導致掉利息"
               },
               {
-                "key": "effective_carry_diversity",
-                "label": "整體有效主力種數",
-                "axis_name": "多樣與法陣",
-                "fmt": "num1",
-                "prev_value": 4.549,
-                "cur_value": 5.641,
-                "prev_score": 21.2,
-                "cur_score": 30.3,
-                "delta_score": 9.1,
-                "tip": "所有對局的有效主力多樣性（熵指數）"
-              },
-              {
-                "key": "pre42_paid_reroll_per_game",
-                "label": "4-2 前付費刷牌（次/局）",
+                "key": "avg_first_round_gold_50",
+                "label": "首達 50 金幣回合",
                 "axis_name": "經濟存錢",
-                "fmt": "num2",
-                "prev_value": 7.6667,
-                "cur_value": 6.625,
-                "prev_score": 36.1,
-                "cur_score": 44.8,
-                "delta_score": 8.7,
-                "tip": "4-2 之前克制付費刷牌的程度"
+                "fmt": "round",
+                "prev_value": 25.5,
+                "cur_value": 19.6667,
+                "prev_score": 0.0,
+                "cur_score": 13.3,
+                "delta_score": 13.3,
+                "tip": "越早存到 50 金幣代表利息滾雪球越快"
               }
             ],
             "weakest": [
@@ -6643,7 +6829,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 40.7917,
+                "cur_value": 29.5417,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -6653,7 +6839,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 13.1667,
+                "cur_value": 14.6667,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -6663,7 +6849,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.8333,
+                "cur_value": 3.0,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
@@ -6674,7 +6860,7 @@
         {
           "id": "spec",
           "arm_key": "shared_trait",
-          "latest_it": 5,
+          "latest_it": 8,
           "lp_points": [
             {
               "it": 1,
@@ -6700,11 +6886,26 @@
               "it": 5,
               "mean_lp": -1.9,
               "top4_rate": 0.42
+            },
+            {
+              "it": 6,
+              "mean_lp": 2.8,
+              "top4_rate": 0.48
+            },
+            {
+              "it": 7,
+              "mean_lp": 1.9,
+              "top4_rate": 0.5
+            },
+            {
+              "it": 8,
+              "mean_lp": 1.5,
+              "top4_rate": 0.45
             }
           ],
           "latest_placement": {
-            "mean_lp": 1.6,
-            "top4_rate": 0.484
+            "mean_lp": 1.77,
+            "top4_rate": 0.4813
           },
           "behavior_points": [
             {
@@ -6736,25 +6937,25 @@
             {
               "it": 2,
               "six_axes": {
-                "overall": 20.0,
+                "overall": 19.8,
                 "axes": {
                   "discipline": {
-                    "score": 14.6
+                    "score": 19.8
                   },
                   "economy": {
-                    "score": 40.5
+                    "score": 41.9
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 1.2
+                    "score": 7.1
                   },
                   "diversity_and_meta": {
-                    "score": 13.7
+                    "score": 3.8
                   },
                   "ceiling_and_read": {
-                    "score": 50.0
+                    "score": 46.4
                   }
                 }
               }
@@ -6762,22 +6963,22 @@
             {
               "it": 3,
               "six_axes": {
-                "overall": 25.1,
+                "overall": 25.3,
                 "axes": {
                   "discipline": {
-                    "score": 23.9
+                    "score": 16.7
                   },
                   "economy": {
-                    "score": 37.3
+                    "score": 39.7
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 0.0
+                    "score": 3.4
                   },
                   "diversity_and_meta": {
-                    "score": 39.5
+                    "score": 42.3
                   },
                   "ceiling_and_read": {
                     "score": 50.0
@@ -6788,25 +6989,25 @@
             {
               "it": 4,
               "six_axes": {
-                "overall": 24.0,
+                "overall": 21.8,
                 "axes": {
                   "discipline": {
-                    "score": 25.0
+                    "score": 22.9
                   },
                   "economy": {
-                    "score": 52.8
+                    "score": 48.8
                   },
                   "pairs_and_traits": {
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 0.8
+                    "score": 1.7
                   },
                   "diversity_and_meta": {
-                    "score": 16.2
+                    "score": 25.2
                   },
                   "ceiling_and_read": {
-                    "score": 49.0
+                    "score": 31.9
                   }
                 }
               }
@@ -6814,7 +7015,7 @@
             {
               "it": 5,
               "six_axes": {
-                "overall": 14.0,
+                "overall": 17.4,
                 "axes": {
                   "discipline": {
                     "score": 22.9
@@ -6826,13 +7027,91 @@
                     "score": 0.0
                   },
                   "tier_and_items": {
-                    "score": 5.4
+                    "score": 6.0
                   },
                   "diversity_and_meta": {
-                    "score": 13.8
+                    "score": 8.6
                   },
                   "ceiling_and_read": {
+                    "score": 25.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 6,
+              "six_axes": {
+                "overall": 23.6,
+                "axes": {
+                  "discipline": {
+                    "score": 17.7
+                  },
+                  "economy": {
+                    "score": 46.4
+                  },
+                  "pairs_and_traits": {
                     "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 2.1
+                  },
+                  "diversity_and_meta": {
+                    "score": 25.1
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 7,
+              "six_axes": {
+                "overall": 21.6,
+                "axes": {
+                  "discipline": {
+                    "score": 16.7
+                  },
+                  "economy": {
+                    "score": 41.1
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 3.2
+                  },
+                  "diversity_and_meta": {
+                    "score": 18.7
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 8,
+              "six_axes": {
+                "overall": 24.5,
+                "axes": {
+                  "discipline": {
+                    "score": 23.9
+                  },
+                  "economy": {
+                    "score": 42.4
+                  },
+                  "pairs_and_traits": {
+                    "score": 0.0
+                  },
+                  "tier_and_items": {
+                    "score": 1.5
+                  },
+                  "diversity_and_meta": {
+                    "score": 29.0
+                  },
+                  "ceiling_and_read": {
+                    "score": 50.0
                   }
                 }
               }
@@ -6842,13 +7121,13 @@
           "latest_games": 24,
           "name": "共享羈絆引導組",
           "latest_six_axes": {
-            "overall": 14.0,
+            "overall": 24.5,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 22.9,
+                "score": 23.9,
                 "covered": 4,
                 "total": 4
               },
@@ -6856,7 +7135,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 41.7,
+                "score": 42.4,
                 "covered": 5,
                 "total": 5
               },
@@ -6872,7 +7151,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 5.4,
+                "score": 1.5,
                 "covered": 3,
                 "total": 7
               },
@@ -6880,7 +7159,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 13.8,
+                "score": 29.0,
                 "covered": 3,
                 "total": 5
               },
@@ -6888,8 +7167,8 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 0.0,
-                "covered": 3,
+                "score": 50.0,
+                "covered": 4,
                 "total": 6
               }
             },
@@ -6900,7 +7179,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 37.7917,
+                "value": 32.0417,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -6912,7 +7191,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 11.0417,
+                "value": 17.125,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -6924,8 +7203,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.0833,
-                "score": 91.7,
+                "value": 0.0417,
+                "score": 95.8,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -6936,7 +7215,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.7917,
+                "value": 2.8333,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -6948,7 +7227,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 16.2105,
+                "value": 16.5882,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -6960,8 +7239,8 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 20.0,
-                "score": 10.0,
+                "value": 25.0,
+                "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
                 "tip": "越早存到 50 金幣代表利息滾雪球越快"
@@ -6972,7 +7251,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.7771,
+                "value": 1.5366,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -6984,8 +7263,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.4583,
-                "score": 54.2,
+                "value": 0.375,
+                "score": 62.5,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -6996,8 +7275,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 6.7083,
-                "score": 44.1,
+                "value": 6.0833,
+                "score": 49.3,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -7068,7 +7347,7 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 0.0833,
+                "value": 0.4583,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": true,
@@ -7080,8 +7359,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.052,
-                "score": 0.2,
+                "value": 0.0621,
+                "score": 1.5,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -7116,8 +7395,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.169,
-                "score": 15.9,
+                "value": 0.0735,
+                "score": 3.1,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -7140,7 +7419,7 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 12.5,
+                "value": 13.2083,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -7164,8 +7443,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 3.413,
-                "score": 14.1,
+                "value": 3.225,
+                "score": 12.3,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -7176,8 +7455,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 4.586,
-                "score": 21.6,
+                "value": 5.954,
+                "score": 32.9,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -7188,8 +7467,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.6667,
-                "score": 5.7,
+                "value": 0.4583,
+                "score": 41.7,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -7236,8 +7515,8 @@
                 "section": "unlocks_and_cap",
                 "key": "level_8_plus_rate",
                 "label": "上 8 人口比例",
-                "value": 0.0,
-                "score": 0.0,
+                "value": 1.0,
+                "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局達到 8 人口以上的比例"
@@ -7272,8 +7551,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": null,
-                "score": null,
+                "value": 0.9342,
+                "score": 100.0,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -7746,28 +8025,28 @@
           "diagnostics": {
             "improved": [
               {
+                "key": "xayah_gnar_share",
+                "label": "剎雅／吶兒依賴率",
+                "axis_name": "多樣與法陣",
+                "fmt": "pct",
+                "prev_value": 0.625,
+                "cur_value": 0.4583,
+                "prev_score": 12.9,
+                "cur_score": 41.7,
+                "delta_score": 28.8,
+                "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
+              },
+              {
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 8.7083,
-                "cur_value": 6.7083,
+                "cur_value": 6.0833,
                 "prev_score": 27.4,
-                "cur_score": 44.1,
-                "delta_score": 16.7,
+                "cur_score": 49.3,
+                "delta_score": 21.9,
                 "tip": "4-2 之前克制付費刷牌的程度"
-              },
-              {
-                "key": "four_cost_ap_equip_rate",
-                "label": "4 費法師接裝率",
-                "axis_name": "裝備與高費",
-                "fmt": "pct",
-                "prev_value": 0.05,
-                "cur_value": 0.169,
-                "prev_score": 0.0,
-                "cur_score": 15.9,
-                "delta_score": 15.9,
-                "tip": "買進 4 費法師後實際幫他配裝的比例"
               },
               {
                 "key": "xp_before_monsters_lost_interest_per_game",
@@ -7775,10 +8054,10 @@
                 "axis_name": "經濟存錢",
                 "fmt": "num2",
                 "prev_value": 0.5833,
-                "cur_value": 0.4583,
+                "cur_value": 0.375,
                 "prev_score": 41.7,
-                "cur_score": 54.2,
-                "delta_score": 12.5,
+                "cur_score": 62.5,
+                "delta_score": 20.8,
                 "tip": "打野怪前無意義按升等導致掉利息"
               }
             ],
@@ -7788,7 +8067,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 37.7917,
+                "cur_value": 32.0417,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -7798,7 +8077,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 11.0417,
+                "cur_value": 17.125,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -7808,7 +8087,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.7917,
+                "cur_value": 2.8333,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
