@@ -1,6 +1,6 @@
 {
   "title": "TFT-GOAT 行為能力六維儀表板",
-  "generated_at": "2026-12-13 01:58:15 (UTC+8)",
+  "generated_at": "2026-12-13 02:28:13 (UTC+8)",
   "runs": [
     {
       "id": "m2",
@@ -10,9 +10,9 @@
       "name": "機器二（5090・多樣性與探索）",
       "status": "已完訓",
       "is_training": false,
-      "log_age_sec": 14852,
+      "log_age_sec": 16652,
       "gpu": {
-        "util_pct": 11,
+        "util_pct": 17,
         "mem_used_mb": 3031,
         "mem_total_mb": 32607
       },
@@ -4423,9 +4423,9 @@
       "name": "機器一（5090・經濟與羈絆）",
       "status": "已停止",
       "is_training": false,
-      "log_age_sec": 27625,
+      "log_age_sec": 29425,
       "gpu": {
-        "util_pct": 92,
+        "util_pct": 22,
         "mem_used_mb": 3089,
         "mem_total_mb": 32607
       },
