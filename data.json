@@ -1,19 +1,19 @@
 {
   "title": "TFT-GOAT 行為能力六維儀表板",
-  "generated_at": "2026-12-12 09:58:12 (UTC+8)",
+  "generated_at": "2026-12-12 10:28:14 (UTC+8)",
   "runs": [
     {
       "id": "m2",
-      "phase": "第 23 階段（訓練中）",
+      "phase": "第 23 階段（已停止）",
       "run_name": "phase23-m2-mixed-top6-gpu1",
       "machine": "機器二（5090・多樣性與探索）",
       "name": "機器二（5090・多樣性與探索）",
-      "status": "訓練中",
-      "is_training": true,
-      "log_age_sec": 10,
+      "status": "已停止",
+      "is_training": false,
+      "log_age_sec": 1811,
       "gpu": {
-        "util_pct": 82,
-        "mem_used_mb": 15949,
+        "util_pct": 69,
+        "mem_used_mb": 13085,
         "mem_total_mb": 32607
       },
       "latest_it": 383,
@@ -4447,16 +4447,16 @@
     },
     {
       "id": "m1",
-      "phase": "第 23 階段（訓練中）",
+      "phase": "第 23 階段（已停止）",
       "run_name": "phase23-m1-mixed-top6-gpu3",
       "machine": "機器一（5090・經濟與羈絆）",
       "name": "機器一（5090・經濟與羈絆）",
-      "status": "訓練中",
-      "is_training": true,
-      "log_age_sec": 7,
+      "status": "已停止",
+      "is_training": false,
+      "log_age_sec": 1808,
       "gpu": {
-        "util_pct": 28,
-        "mem_used_mb": 3089,
+        "util_pct": 0,
+        "mem_used_mb": 145,
         "mem_total_mb": 32607
       },
       "latest_it": 623,
