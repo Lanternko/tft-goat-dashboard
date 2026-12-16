@@ -1,6 +1,6 @@
 {
   "title": "TFT-GOAT 六維驗收儀表板",
-  "generated_at": "2026-12-17 03:58:15 (UTC+8)",
+  "generated_at": "2026-12-17 04:28:14 (UTC+8)",
   "runs": [
     {
       "id": "m1",
@@ -10,250 +10,250 @@
       "name": "機器一（5090）",
       "status": "訓練中",
       "is_training": true,
-      "log_age_sec": 6,
+      "log_age_sec": 3,
       "gpu": {
-        "util_pct": 50,
+        "util_pct": 62,
         "mem_used_mb": 5547,
         "mem_total_mb": 32607
       },
-      "latest_it": 2672,
-      "games_per_hour": 17386.8,
+      "latest_it": 2807,
+      "games_per_hour": 17380.6,
       "arms": [
         {
           "id": "m1_tx3l_league4v4",
           "arm_key": "m1_tx3l_league4v4",
-          "latest_it": 2672,
+          "latest_it": 2807,
           "reward_config": {},
           "lp_points": [
             {
-              "it": 66,
-              "mean_lp": -27.83,
-              "top4_rate": 0.0012,
+              "it": 70,
+              "mean_lp": -27.58,
+              "top4_rate": 0.0017,
               "win_rate": 0.0,
               "two_star_rate": 0.009
             },
             {
-              "it": 132,
-              "mean_lp": -24.97,
-              "top4_rate": 0.0039
+              "it": 140,
+              "mean_lp": -25.36,
+              "top4_rate": 0.0031
             },
             {
-              "it": 198,
-              "mean_lp": -26.86,
-              "top4_rate": 0.0027
+              "it": 210,
+              "mean_lp": -27.09,
+              "top4_rate": 0.0031
             },
             {
-              "it": 264,
-              "mean_lp": -29.02,
-              "top4_rate": 0.0024,
+              "it": 280,
+              "mean_lp": -29.39,
+              "top4_rate": 0.0023,
               "win_rate": 0.0,
-              "two_star_rate": 0.0873
+              "two_star_rate": 0.0806
             },
             {
-              "it": 330,
-              "mean_lp": -29.76,
-              "top4_rate": 0.0033
+              "it": 350,
+              "mean_lp": -29.24,
+              "top4_rate": 0.0036
             },
             {
-              "it": 396,
+              "it": 420,
+              "mean_lp": -27.28,
+              "top4_rate": 0.0047
+            },
+            {
+              "it": 490,
+              "mean_lp": -27.59,
+              "top4_rate": 0.0057
+            },
+            {
+              "it": 560,
               "mean_lp": -27.75,
-              "top4_rate": 0.0041
-            },
-            {
-              "it": 462,
-              "mean_lp": -27.02,
-              "top4_rate": 0.0053
-            },
-            {
-              "it": 528,
-              "mean_lp": -28.22,
-              "top4_rate": 0.0067
-            },
-            {
-              "it": 594,
-              "mean_lp": -27.22,
-              "top4_rate": 0.0092,
+              "top4_rate": 0.0071,
               "win_rate": 0.0,
-              "two_star_rate": 0.1972
+              "two_star_rate": 0.3586
             },
             {
-              "it": 660,
-              "mean_lp": -27.69,
-              "top4_rate": 0.0111
+              "it": 630,
+              "mean_lp": -27.88,
+              "top4_rate": 0.0109
             },
             {
-              "it": 726,
-              "mean_lp": -25.73,
-              "top4_rate": 0.0156
+              "it": 700,
+              "mean_lp": -26.23,
+              "top4_rate": 0.0134
             },
             {
-              "it": 792,
-              "mean_lp": -28.27,
-              "top4_rate": 0.0114
+              "it": 770,
+              "mean_lp": -27.18,
+              "top4_rate": 0.0129
             },
             {
-              "it": 858,
-              "mean_lp": -26.36,
-              "top4_rate": 0.0141,
+              "it": 840,
+              "mean_lp": -27.23,
+              "top4_rate": 0.0117
+            },
+            {
+              "it": 910,
+              "mean_lp": -26.34,
+              "top4_rate": 0.019,
               "win_rate": 0.0,
-              "two_star_rate": 0.3333
+              "two_star_rate": 0.2431
             },
             {
-              "it": 924,
-              "mean_lp": -26.26,
-              "top4_rate": 0.0177
+              "it": 980,
+              "mean_lp": -25.23,
+              "top4_rate": 0.0183
             },
             {
-              "it": 990,
-              "mean_lp": -25.38,
-              "top4_rate": 0.0186
-            },
-            {
-              "it": 1056,
-              "mean_lp": -25.04,
+              "it": 1050,
+              "mean_lp": -25.02,
               "top4_rate": 0.0211
             },
             {
-              "it": 1122,
-              "mean_lp": -26.33,
-              "top4_rate": 0.02,
+              "it": 1120,
+              "mean_lp": -26.21,
+              "top4_rate": 0.0201
+            },
+            {
+              "it": 1190,
+              "mean_lp": -27.94,
+              "top4_rate": 0.0163,
               "win_rate": 0.0,
-              "two_star_rate": 0.2925
+              "two_star_rate": 0.2628
             },
             {
-              "it": 1188,
-              "mean_lp": -27.85,
-              "top4_rate": 0.0165
+              "it": 1260,
+              "mean_lp": -27.0,
+              "top4_rate": 0.0199
             },
             {
-              "it": 1254,
-              "mean_lp": -27.17,
-              "top4_rate": 0.0208
+              "it": 1330,
+              "mean_lp": -25.78,
+              "top4_rate": 0.0267
             },
             {
-              "it": 1320,
-              "mean_lp": -25.86,
-              "top4_rate": 0.025
+              "it": 1400,
+              "mean_lp": -27.75,
+              "top4_rate": 0.0216
             },
             {
-              "it": 1386,
-              "mean_lp": -27.25,
-              "top4_rate": 0.0247,
+              "it": 1470,
+              "mean_lp": -26.89,
+              "top4_rate": 0.0286,
               "win_rate": 0.0,
-              "two_star_rate": 0.3262
+              "two_star_rate": 0.2878
             },
             {
-              "it": 1452,
-              "mean_lp": -27.16,
-              "top4_rate": 0.0253
+              "it": 1540,
+              "mean_lp": -28.17,
+              "top4_rate": 0.0199
             },
             {
-              "it": 1518,
-              "mean_lp": -27.9,
-              "top4_rate": 0.0221
-            },
-            {
-              "it": 1584,
-              "mean_lp": -28.28,
+              "it": 1610,
+              "mean_lp": -28.58,
               "top4_rate": 0.0173
             },
             {
-              "it": 1650,
-              "mean_lp": -27.7,
-              "top4_rate": 0.0227,
+              "it": 1680,
+              "mean_lp": -25.88,
+              "top4_rate": 0.0293
+            },
+            {
+              "it": 1750,
+              "mean_lp": -25.61,
+              "top4_rate": 0.0303,
               "win_rate": 0.0,
-              "two_star_rate": 0.3103
+              "two_star_rate": 0.3403
             },
             {
-              "it": 1716,
-              "mean_lp": -25.05,
-              "top4_rate": 0.0326
+              "it": 1820,
+              "mean_lp": -26.11,
+              "top4_rate": 0.0299
             },
             {
-              "it": 1782,
-              "mean_lp": -25.62,
-              "top4_rate": 0.0297
+              "it": 1890,
+              "mean_lp": -25.76,
+              "top4_rate": 0.0381
             },
             {
-              "it": 1848,
-              "mean_lp": -26.31,
-              "top4_rate": 0.0332
-            },
-            {
-              "it": 1914,
-              "mean_lp": -26.61,
-              "top4_rate": 0.0368,
+              "it": 1960,
+              "mean_lp": -28.54,
+              "top4_rate": 0.0319,
               "win_rate": 0.0,
-              "two_star_rate": 0.4203
+              "two_star_rate": 0.3662
             },
             {
-              "it": 1980,
-              "mean_lp": -28.2,
-              "top4_rate": 0.0309
+              "it": 2030,
+              "mean_lp": -25.95,
+              "top4_rate": 0.034
             },
             {
-              "it": 2046,
-              "mean_lp": -25.53,
-              "top4_rate": 0.0347
+              "it": 2100,
+              "mean_lp": -25.66,
+              "top4_rate": 0.0386
             },
             {
-              "it": 2112,
-              "mean_lp": -25.91,
-              "top4_rate": 0.0394
+              "it": 2170,
+              "mean_lp": -26.49,
+              "top4_rate": 0.0364
             },
             {
-              "it": 2178,
-              "mean_lp": -26.39,
-              "top4_rate": 0.0368,
+              "it": 2240,
+              "mean_lp": -26.35,
+              "top4_rate": 0.0363,
               "win_rate": 0.0,
-              "two_star_rate": 0.3904
-            },
-            {
-              "it": 2244,
-              "mean_lp": -26.22,
-              "top4_rate": 0.0374
+              "two_star_rate": 0.4357
             },
             {
               "it": 2310,
-              "mean_lp": -25.23,
-              "top4_rate": 0.0444
+              "mean_lp": -25.17,
+              "top4_rate": 0.0451
             },
             {
-              "it": 2376,
-              "mean_lp": -26.51,
-              "top4_rate": 0.04
+              "it": 2380,
+              "mean_lp": -26.45,
+              "top4_rate": 0.0413
             },
             {
-              "it": 2442,
-              "mean_lp": -27.13,
-              "top4_rate": 0.0383
+              "it": 2450,
+              "mean_lp": -27.12,
+              "top4_rate": 0.0384
             },
             {
-              "it": 2508,
-              "mean_lp": -27.03,
-              "top4_rate": 0.0412
+              "it": 2520,
+              "mean_lp": -27.0,
+              "top4_rate": 0.0421
             },
             {
-              "it": 2574,
-              "mean_lp": -25.79,
-              "top4_rate": 0.0567
+              "it": 2590,
+              "mean_lp": -25.94,
+              "top4_rate": 0.0563
             },
             {
-              "it": 2640,
-              "mean_lp": -25.75,
-              "top4_rate": 0.0559
+              "it": 2660,
+              "mean_lp": -25.53,
+              "top4_rate": 0.052
             },
             {
-              "it": 2672,
-              "mean_lp": -26.13,
-              "top4_rate": 0.0413,
+              "it": 2730,
+              "mean_lp": -26.43,
+              "top4_rate": 0.0534
+            },
+            {
+              "it": 2800,
+              "mean_lp": -27.8,
+              "top4_rate": 0.0381
+            },
+            {
+              "it": 2807,
+              "mean_lp": -26.97,
+              "top4_rate": 0.0429,
               "win_rate": 0.0,
-              "two_star_rate": 0.3542
+              "two_star_rate": 0.4161
             }
           ],
           "latest_placement": {
-            "mean_lp": -26.3,
-            "top4_rate": 0.0435
+            "mean_lp": -27.14,
+            "top4_rate": 0.045
           },
           "behavior_points": [
             {
@@ -283,235 +283,235 @@
               }
             },
             {
-              "it": 278,
+              "it": 293,
               "six_axes": {
-                "overall": 47.8,
+                "overall": 43.3,
                 "axes": {
                   "discipline": {
                     "score": 17.7
                   },
                   "economy": {
-                    "score": 82.1
+                    "score": 80.3
                   },
                   "pairs_and_traits": {
-                    "score": 35.5
+                    "score": 35.3
                   },
                   "tier_and_items": {
-                    "score": 49.9
+                    "score": 52.0
                   },
                   "diversity_and_meta": {
-                    "score": 53.3
+                    "score": 36.2
                   },
                   "ceiling_and_read": {
-                    "score": 48.2
+                    "score": 38.1
                   }
                 }
               }
             },
             {
-              "it": 562,
+              "it": 592,
               "six_axes": {
-                "overall": 45.2,
-                "axes": {
-                  "discipline": {
-                    "score": 15.6
-                  },
-                  "economy": {
-                    "score": 59.7
-                  },
-                  "pairs_and_traits": {
-                    "score": 48.1
-                  },
-                  "tier_and_items": {
-                    "score": 43.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 48.7
-                  },
-                  "ceiling_and_read": {
-                    "score": 55.9
-                  }
-                }
-              }
-            },
-            {
-              "it": 837,
-              "six_axes": {
-                "overall": 47.1,
+                "overall": 39.5,
                 "axes": {
                   "discipline": {
                     "score": 16.7
                   },
                   "economy": {
-                    "score": 32.9
+                    "score": 56.8
                   },
                   "pairs_and_traits": {
-                    "score": 51.7
+                    "score": 55.9
                   },
                   "tier_and_items": {
-                    "score": 51.5
+                    "score": 42.7
                   },
                   "diversity_and_meta": {
-                    "score": 71.5
+                    "score": 32.2
                   },
                   "ceiling_and_read": {
-                    "score": 58.6
+                    "score": 32.6
                   }
                 }
               }
             },
             {
-              "it": 1107,
+              "it": 880,
               "six_axes": {
-                "overall": 43.0,
+                "overall": 44.2,
+                "axes": {
+                  "discipline": {
+                    "score": 14.6
+                  },
+                  "economy": {
+                    "score": 43.9
+                  },
+                  "pairs_and_traits": {
+                    "score": 51.9
+                  },
+                  "tier_and_items": {
+                    "score": 51.0
+                  },
+                  "diversity_and_meta": {
+                    "score": 60.9
+                  },
+                  "ceiling_and_read": {
+                    "score": 42.8
+                  }
+                }
+              }
+            },
+            {
+              "it": 1163,
+              "six_axes": {
+                "overall": 44.8,
                 "axes": {
                   "discipline": {
                     "score": 18.8
                   },
                   "economy": {
-                    "score": 46.5
+                    "score": 37.2
                   },
                   "pairs_and_traits": {
-                    "score": 52.8
+                    "score": 52.1
                   },
                   "tier_and_items": {
-                    "score": 52.4
+                    "score": 49.2
                   },
                   "diversity_and_meta": {
-                    "score": 39.0
+                    "score": 52.7
                   },
                   "ceiling_and_read": {
-                    "score": 48.7
+                    "score": 58.5
                   }
                 }
               }
             },
             {
-              "it": 1373,
+              "it": 1443,
               "six_axes": {
-                "overall": 40.5,
+                "overall": 43.3,
+                "axes": {
+                  "discipline": {
+                    "score": 17.7
+                  },
+                  "economy": {
+                    "score": 40.3
+                  },
+                  "pairs_and_traits": {
+                    "score": 56.0
+                  },
+                  "tier_and_items": {
+                    "score": 48.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 42.4
+                  },
+                  "ceiling_and_read": {
+                    "score": 55.1
+                  }
+                }
+              }
+            },
+            {
+              "it": 1720,
+              "six_axes": {
+                "overall": 39.7,
                 "axes": {
                   "discipline": {
                     "score": 21.9
                   },
                   "economy": {
-                    "score": 33.0
+                    "score": 27.5
                   },
                   "pairs_and_traits": {
-                    "score": 56.9
+                    "score": 59.9
                   },
                   "tier_and_items": {
-                    "score": 53.1
+                    "score": 55.2
                   },
                   "diversity_and_meta": {
-                    "score": 50.0
+                    "score": 32.0
                   },
                   "ceiling_and_read": {
-                    "score": 28.0
+                    "score": 41.9
                   }
                 }
               }
             },
             {
-              "it": 1637,
+              "it": 1994,
               "six_axes": {
-                "overall": 39.5,
-                "axes": {
-                  "discipline": {
-                    "score": 23.9
-                  },
-                  "economy": {
-                    "score": 32.6
-                  },
-                  "pairs_and_traits": {
-                    "score": 60.7
-                  },
-                  "tier_and_items": {
-                    "score": 53.9
-                  },
-                  "diversity_and_meta": {
-                    "score": 31.8
-                  },
-                  "ceiling_and_read": {
-                    "score": 33.9
-                  }
-                }
-              }
-            },
-            {
-              "it": 1898,
-              "six_axes": {
-                "overall": 44.1,
+                "overall": 47.4,
                 "axes": {
                   "discipline": {
                     "score": 21.9
                   },
                   "economy": {
-                    "score": 40.0
+                    "score": 42.8
                   },
                   "pairs_and_traits": {
-                    "score": 59.8
+                    "score": 61.2
                   },
                   "tier_and_items": {
-                    "score": 51.7
+                    "score": 55.5
                   },
                   "diversity_and_meta": {
-                    "score": 49.4
+                    "score": 64.7
                   },
                   "ceiling_and_read": {
-                    "score": 42.0
+                    "score": 38.5
                   }
                 }
               }
             },
             {
-              "it": 2158,
+              "it": 2267,
               "six_axes": {
-                "overall": 39.9,
+                "overall": 40.9,
                 "axes": {
                   "discipline": {
-                    "score": 20.8
+                    "score": 22.9
                   },
                   "economy": {
-                    "score": 40.9
+                    "score": 39.2
                   },
                   "pairs_and_traits": {
-                    "score": 64.5
-                  },
-                  "tier_and_items": {
-                    "score": 48.4
-                  },
-                  "diversity_and_meta": {
-                    "score": 31.9
-                  },
-                  "ceiling_and_read": {
-                    "score": 32.9
-                  }
-                }
-              }
-            },
-            {
-              "it": 2672,
-              "six_axes": {
-                "overall": 40.8,
-                "axes": {
-                  "discipline": {
-                    "score": 16.7
-                  },
-                  "economy": {
-                    "score": 25.2
-                  },
-                  "pairs_and_traits": {
-                    "score": 62.5
+                    "score": 63.5
                   },
                   "tier_and_items": {
                     "score": 53.0
                   },
                   "diversity_and_meta": {
-                    "score": 29.7
+                    "score": 27.5
                   },
                   "ceiling_and_read": {
-                    "score": 57.8
+                    "score": 39.5
+                  }
+                }
+              }
+            },
+            {
+              "it": 2807,
+              "six_axes": {
+                "overall": 35.1,
+                "axes": {
+                  "discipline": {
+                    "score": 20.8
+                  },
+                  "economy": {
+                    "score": 25.0
+                  },
+                  "pairs_and_traits": {
+                    "score": 63.4
+                  },
+                  "tier_and_items": {
+                    "score": 47.4
+                  },
+                  "diversity_and_meta": {
+                    "score": 25.1
+                  },
+                  "ceiling_and_read": {
+                    "score": 28.8
                   }
                 }
               }
@@ -521,13 +521,13 @@
           "latest_games": 24,
           "name": "m1_tx3l_league4v4",
           "latest_six_axes": {
-            "overall": 40.8,
+            "overall": 35.1,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 16.7,
+                "score": 20.8,
                 "covered": 4,
                 "total": 4
               },
@@ -535,7 +535,7 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 25.2,
+                "score": 25.0,
                 "covered": 4,
                 "total": 5
               },
@@ -543,7 +543,7 @@
                 "name": "湊星與羈絆",
                 "short": "湊星羈絆",
                 "desc": "越接近 100 代表越懂拿對子、追二星與拼出完整羈絆",
-                "score": 62.5,
+                "score": 63.4,
                 "covered": 6,
                 "total": 6
               },
@@ -551,7 +551,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 53.0,
+                "score": 47.4,
                 "covered": 6,
                 "total": 7
               },
@@ -559,15 +559,15 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 29.7,
-                "covered": 4,
+                "score": 25.1,
+                "covered": 5,
                 "total": 5
               },
               "ceiling_and_read": {
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 57.8,
+                "score": 28.8,
                 "covered": 6,
                 "total": 6
               }
@@ -579,7 +579,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 6.5833,
+                "value": 10.9583,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -591,7 +591,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 9.4167,
+                "value": 9.2083,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -603,8 +603,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.3333,
-                "score": 66.7,
+                "value": 0.1667,
+                "score": 83.3,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -615,7 +615,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.2917,
+                "value": 2.25,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -627,7 +627,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 16.8182,
+                "value": 17.5625,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -639,7 +639,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 21.5,
+                "value": 23.75,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -651,7 +651,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 1.9458,
+                "value": 2.7126,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -675,8 +675,8 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 11.9167,
-                "score": 0.7,
+                "value": 16.375,
+                "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "4-2 之前克制付費刷牌的程度"
@@ -687,8 +687,8 @@
                 "section": "pairs_and_traits",
                 "key": "pair_safe_hit_rate",
                 "label": "對子安全命中率",
-                "value": 0.7468,
-                "score": 78.1,
+                "value": 0.8022,
+                "score": 86.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "不掉息時看到對子主動買下的比例"
@@ -699,7 +699,7 @@
                 "section": "pairs_and_traits",
                 "key": "upgrade_2star_hit_rate",
                 "label": "聽牌追二星命中率",
-                "value": 0.99,
+                "value": 1.0,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -711,8 +711,8 @@
                 "section": "pairs_and_traits",
                 "key": "stage32_two_star_ratio",
                 "label": "3-2 二星棋佔比",
-                "value": 0.3542,
-                "score": 46.2,
+                "value": 0.4161,
+                "score": 57.5,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "3-2 回合場上二星棋子的比例"
@@ -723,8 +723,8 @@
                 "section": "pairs_and_traits",
                 "key": "trait_upgrade_hit_rate",
                 "label": "羈絆補位命中率",
-                "value": 0.5,
-                "score": 50.0,
+                "value": 0.5354,
+                "score": 55.1,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "商店出現可湊新羈絆檔位棋子時買下的比例"
@@ -735,8 +735,8 @@
                 "section": "pairs_and_traits",
                 "key": "orphan_unit_rate",
                 "label": "無羈絆孤兒棋率",
-                "value": 0.155,
-                "score": 59.1,
+                "value": 0.1691,
+                "score": 54.8,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "場上無裝且沒開任何共享羈絆的棋子比例"
@@ -747,8 +747,8 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 3.1667,
-                "score": 41.7,
+                "value": 2.5833,
+                "score": 27.1,
                 "fmt": "num2",
                 "higher_is_better": true,
                 "tip": "終局場上啟動的共享羈絆總數"
@@ -759,8 +759,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.0514,
-                "score": 0.2,
+                "value": 0.0331,
+                "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -771,8 +771,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ad_match_rate",
                 "label": "純物理裝備對位率",
-                "value": 0.7063,
-                "score": 82.0,
+                "value": 0.5044,
+                "score": 56.8,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純物理裝穿在物理主力身上的回合比例"
@@ -783,8 +783,8 @@
                 "section": "tier_and_items",
                 "key": "pure_tank_match_rate",
                 "label": "純坦克裝備對位率",
-                "value": 0.7665,
-                "score": 89.6,
+                "value": 0.8744,
+                "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純防禦裝穿在坦克身上的回合比例"
@@ -795,8 +795,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.1071,
-                "score": 7.6,
+                "value": 0.0455,
+                "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -807,8 +807,8 @@
                 "section": "tier_and_items",
                 "key": "avg_final_itemized_carry_cost_star",
                 "label": "終局持裝主力星費",
-                "value": 4.7917,
-                "score": 41.7,
+                "value": 4.125,
+                "score": 29.5,
                 "fmt": "num2",
                 "higher_is_better": true,
                 "tip": "終局主裝備持有者的「費用 × 星等」"
@@ -819,8 +819,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 1.3333,
-                "score": 97.0,
+                "value": 1.2083,
+                "score": 98.1,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -843,8 +843,8 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": null,
-                "score": null,
+                "value": 1.89,
+                "score": 0.0,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "進前四對局中的有效主力多樣性（熵指數）"
@@ -855,8 +855,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 5.222,
-                "score": 26.9,
+                "value": 5.078,
+                "score": 25.7,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -867,8 +867,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.1667,
-                "score": 91.9,
+                "value": 0.0833,
+                "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -903,8 +903,8 @@
                 "section": "unlocks_and_cap",
                 "key": "unlocked_bought_rate",
                 "label": "解鎖卡購買轉化率",
-                "value": 0.5538,
-                "score": 77.5,
+                "value": 0.5208,
+                "score": 72.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "解鎖專屬卡後實際買進使用的比例"
@@ -915,8 +915,8 @@
                 "section": "unlocks_and_cap",
                 "key": "level_8_plus_rate",
                 "label": "上 8 人口比例",
-                "value": 0.8333,
-                "score": 97.6,
+                "value": 0.4583,
+                "score": 44.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局達到 8 人口以上的比例"
@@ -927,8 +927,8 @@
                 "section": "unlocks_and_cap",
                 "key": "final_2star_4cost_rate",
                 "label": "終局二星 4 費比例",
-                "value": 0.0833,
-                "score": 5.1,
+                "value": 0.0417,
+                "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局場上有至少一隻二星 4 費的比例"
@@ -939,8 +939,8 @@
                 "section": "unlocks_and_cap",
                 "key": "final_5cost_rate",
                 "label": "終局五費比例",
-                "value": 0.2083,
-                "score": 26.4,
+                "value": 0.1667,
+                "score": 19.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局場上有五費卡的比例"
@@ -951,8 +951,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": 0.6767,
-                "score": 100.0,
+                "value": -1.0,
+                "score": 0.0,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -963,8 +963,8 @@
                 "section": "combat_learning",
                 "key": "low_damage_carry_adjusted_rate",
                 "label": "低傷主力調整率",
-                "value": 0.3333,
-                "score": 40.5,
+                "value": 0.3077,
+                "score": 36.8,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "持裝主力連續低傷害後 2 回合內換人的比例"
@@ -1430,35 +1430,35 @@
                 "axis_name": "湊星與羈絆",
                 "fmt": "pct",
                 "prev_value": 0.4118,
-                "cur_value": 0.99,
+                "cur_value": 1.0,
                 "prev_score": 17.2,
                 "cur_score": 100.0,
                 "delta_score": 82.8,
                 "tip": "手上已有兩張一星時買下第三張合二星的比例"
               },
               {
-                "key": "pure_ad_match_rate",
-                "label": "純物理裝備對位率",
-                "axis_name": "裝備與高費",
-                "fmt": "pct",
-                "prev_value": 0.251,
-                "cur_value": 0.7063,
-                "prev_score": 25.1,
-                "cur_score": 82.0,
-                "delta_score": 56.9,
-                "tip": "純物理裝穿在物理主力身上的回合比例"
-              },
-              {
-                "key": "orphan_unit_rate",
-                "label": "無羈絆孤兒棋率",
+                "key": "stage32_two_star_ratio",
+                "label": "3-2 二星棋佔比",
                 "axis_name": "湊星與羈絆",
                 "fmt": "pct",
-                "prev_value": 0.3376,
-                "cur_value": 0.155,
-                "prev_score": 3.8,
-                "cur_score": 59.1,
-                "delta_score": 55.3,
-                "tip": "場上無裝且沒開任何共享羈絆的棋子比例"
+                "prev_value": 0.009,
+                "cur_value": 0.4161,
+                "prev_score": 0.0,
+                "cur_score": 57.5,
+                "delta_score": 57.5,
+                "tip": "3-2 回合場上二星棋子的比例"
+              },
+              {
+                "key": "pair_safe_hit_rate",
+                "label": "對子安全命中率",
+                "axis_name": "湊星與羈絆",
+                "fmt": "pct",
+                "prev_value": 0.4018,
+                "cur_value": 0.8022,
+                "prev_score": 28.8,
+                "cur_score": 86.0,
+                "delta_score": 57.2,
+                "tip": "不掉息時看到對子主動買下的比例"
               }
             ],
             "weakest": [
@@ -1467,7 +1467,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 6.5833,
+                "cur_value": 10.9583,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -1477,7 +1477,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 9.4167,
+                "cur_value": 9.2083,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -1487,7 +1487,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.2917,
+                "cur_value": 2.25,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
@@ -1505,250 +1505,250 @@
       "name": "機器二（5090）",
       "status": "訓練中",
       "is_training": true,
-      "log_age_sec": 0,
+      "log_age_sec": 13,
       "gpu": {
-        "util_pct": 68,
+        "util_pct": 99,
         "mem_used_mb": 6313,
         "mem_total_mb": 32607
       },
-      "latest_it": 2343,
-      "games_per_hour": 15267.9,
+      "latest_it": 2467,
+      "games_per_hour": 15302.8,
       "arms": [
         {
           "id": "m2_tx4l_league4v4",
           "arm_key": "m2_tx4l_league4v4",
-          "latest_it": 2343,
+          "latest_it": 2467,
           "reward_config": {},
           "lp_points": [
             {
-              "it": 58,
-              "mean_lp": -23.21,
-              "top4_rate": 0.0028,
+              "it": 61,
+              "mean_lp": -23.36,
+              "top4_rate": 0.003,
               "win_rate": 0.0,
               "two_star_rate": 0.0
             },
             {
-              "it": 116,
-              "mean_lp": -26.63,
-              "top4_rate": 0.0028
+              "it": 122,
+              "mean_lp": -26.72,
+              "top4_rate": 0.0023
             },
             {
-              "it": 174,
-              "mean_lp": -27.92,
-              "top4_rate": 0.0021
+              "it": 183,
+              "mean_lp": -27.91,
+              "top4_rate": 0.002
             },
             {
-              "it": 232,
-              "mean_lp": -28.12,
-              "top4_rate": 0.0017,
+              "it": 244,
+              "mean_lp": -28.71,
+              "top4_rate": 0.0016,
               "win_rate": 0.0,
-              "two_star_rate": 0.0547
+              "two_star_rate": 0.0662
             },
             {
-              "it": 290,
-              "mean_lp": -29.34,
+              "it": 305,
+              "mean_lp": -29.15,
+              "top4_rate": 0.0034
+            },
+            {
+              "it": 366,
+              "mean_lp": -29.04,
               "top4_rate": 0.0033
             },
             {
-              "it": 348,
-              "mean_lp": -29.44,
-              "top4_rate": 0.0031
-            },
-            {
-              "it": 406,
-              "mean_lp": -27.57,
-              "top4_rate": 0.004
-            },
-            {
-              "it": 464,
-              "mean_lp": -28.53,
-              "top4_rate": 0.0031,
-              "win_rate": 0.0,
-              "two_star_rate": 0.1077
-            },
-            {
-              "it": 522,
-              "mean_lp": -29.82,
+              "it": 427,
+              "mean_lp": -27.47,
               "top4_rate": 0.0043
             },
             {
-              "it": 580,
-              "mean_lp": -28.51,
-              "top4_rate": 0.0076
+              "it": 488,
+              "mean_lp": -29.69,
+              "top4_rate": 0.0033
             },
             {
-              "it": 638,
-              "mean_lp": -27.74,
-              "top4_rate": 0.01
-            },
-            {
-              "it": 696,
-              "mean_lp": -26.7,
-              "top4_rate": 0.0141
-            },
-            {
-              "it": 754,
-              "mean_lp": -27.0,
-              "top4_rate": 0.0129,
+              "it": 549,
+              "mean_lp": -28.78,
+              "top4_rate": 0.0062,
               "win_rate": 0.0,
-              "two_star_rate": 0.2803
+              "two_star_rate": 0.1135
             },
             {
-              "it": 812,
-              "mean_lp": -26.29,
-              "top4_rate": 0.0153
+              "it": 610,
+              "mean_lp": -28.63,
+              "top4_rate": 0.0064
             },
             {
-              "it": 870,
-              "mean_lp": -26.9,
+              "it": 671,
+              "mean_lp": -26.38,
+              "top4_rate": 0.0154
+            },
+            {
+              "it": 732,
+              "mean_lp": -27.1,
+              "top4_rate": 0.0118
+            },
+            {
+              "it": 793,
+              "mean_lp": -27.1,
+              "top4_rate": 0.013,
+              "win_rate": 0.0,
+              "two_star_rate": 0.3381
+            },
+            {
+              "it": 854,
+              "mean_lp": -26.45,
+              "top4_rate": 0.0207
+            },
+            {
+              "it": 915,
+              "mean_lp": -26.64,
+              "top4_rate": 0.018
+            },
+            {
+              "it": 976,
+              "mean_lp": -27.35,
+              "top4_rate": 0.0187
+            },
+            {
+              "it": 1037,
+              "mean_lp": -27.18,
+              "top4_rate": 0.0254,
+              "win_rate": 0.0,
+              "two_star_rate": 0.3538
+            },
+            {
+              "it": 1098,
+              "mean_lp": -27.03,
+              "top4_rate": 0.0192
+            },
+            {
+              "it": 1159,
+              "mean_lp": -26.94,
+              "top4_rate": 0.0182
+            },
+            {
+              "it": 1220,
+              "mean_lp": -26.74,
               "top4_rate": 0.0198
             },
             {
-              "it": 928,
-              "mean_lp": -26.89,
-              "top4_rate": 0.0171
-            },
-            {
-              "it": 986,
-              "mean_lp": -27.21,
-              "top4_rate": 0.0198,
+              "it": 1281,
+              "mean_lp": -25.81,
+              "top4_rate": 0.0326,
               "win_rate": 0.0,
-              "two_star_rate": 0.3194
+              "two_star_rate": 0.4444
             },
             {
-              "it": 1044,
-              "mean_lp": -27.19,
-              "top4_rate": 0.0266
+              "it": 1342,
+              "mean_lp": -26.63,
+              "top4_rate": 0.0285
             },
             {
-              "it": 1102,
-              "mean_lp": -27.1,
-              "top4_rate": 0.0178
-            },
-            {
-              "it": 1160,
-              "mean_lp": -26.94,
-              "top4_rate": 0.019
-            },
-            {
-              "it": 1218,
-              "mean_lp": -26.76,
-              "top4_rate": 0.0191,
-              "win_rate": 0.0,
-              "two_star_rate": 0.383
-            },
-            {
-              "it": 1276,
-              "mean_lp": -25.93,
-              "top4_rate": 0.0322
-            },
-            {
-              "it": 1334,
-              "mean_lp": -26.33,
-              "top4_rate": 0.0288
-            },
-            {
-              "it": 1392,
-              "mean_lp": -27.9,
-              "top4_rate": 0.0243
-            },
-            {
-              "it": 1450,
-              "mean_lp": -27.98,
-              "top4_rate": 0.0238,
-              "win_rate": 0.0,
-              "two_star_rate": 0.3546
-            },
-            {
-              "it": 1508,
-              "mean_lp": -27.62,
-              "top4_rate": 0.0307
-            },
-            {
-              "it": 1566,
-              "mean_lp": -27.75,
+              "it": 1403,
+              "mean_lp": -27.71,
               "top4_rate": 0.0241
             },
             {
-              "it": 1624,
-              "mean_lp": -28.33,
-              "top4_rate": 0.0226
+              "it": 1464,
+              "mean_lp": -28.04,
+              "top4_rate": 0.0238
             },
             {
-              "it": 1682,
-              "mean_lp": -29.45,
-              "top4_rate": 0.0164,
+              "it": 1525,
+              "mean_lp": -27.61,
+              "top4_rate": 0.0302,
               "win_rate": 0.0,
-              "two_star_rate": 0.4056
+              "two_star_rate": 0.4161
             },
             {
-              "it": 1740,
-              "mean_lp": -29.03,
-              "top4_rate": 0.0279
+              "it": 1586,
+              "mean_lp": -28.31,
+              "top4_rate": 0.0215
             },
             {
-              "it": 1798,
-              "mean_lp": -27.48,
-              "top4_rate": 0.0279
+              "it": 1647,
+              "mean_lp": -28.29,
+              "top4_rate": 0.0225
             },
             {
-              "it": 1856,
-              "mean_lp": -27.2,
-              "top4_rate": 0.0257
+              "it": 1708,
+              "mean_lp": -29.74,
+              "top4_rate": 0.0192
             },
             {
-              "it": 1914,
-              "mean_lp": -27.32,
-              "top4_rate": 0.0266,
+              "it": 1769,
+              "mean_lp": -28.12,
+              "top4_rate": 0.0284,
               "win_rate": 0.0,
-              "two_star_rate": 0.4326
+              "two_star_rate": 0.4328
             },
             {
-              "it": 1972,
-              "mean_lp": -28.26,
-              "top4_rate": 0.0272
+              "it": 1830,
+              "mean_lp": -26.64,
+              "top4_rate": 0.03
             },
             {
-              "it": 2030,
-              "mean_lp": -28.7,
-              "top4_rate": 0.0267
+              "it": 1891,
+              "mean_lp": -28.17,
+              "top4_rate": 0.0236
             },
             {
-              "it": 2088,
-              "mean_lp": -28.03,
-              "top4_rate": 0.0272
+              "it": 1952,
+              "mean_lp": -27.88,
+              "top4_rate": 0.0261
             },
             {
-              "it": 2146,
-              "mean_lp": -26.88,
-              "top4_rate": 0.0367
-            },
-            {
-              "it": 2204,
-              "mean_lp": -26.44,
-              "top4_rate": 0.0402
-            },
-            {
-              "it": 2262,
-              "mean_lp": -27.07,
-              "top4_rate": 0.0355
-            },
-            {
-              "it": 2320,
-              "mean_lp": -28.58,
-              "top4_rate": 0.0326
-            },
-            {
-              "it": 2343,
-              "mean_lp": -28.6,
-              "top4_rate": 0.0304,
+              "it": 2013,
+              "mean_lp": -27.94,
+              "top4_rate": 0.0292,
               "win_rate": 0.0,
-              "two_star_rate": 0.446
+              "two_star_rate": 0.4928
+            },
+            {
+              "it": 2074,
+              "mean_lp": -28.83,
+              "top4_rate": 0.0254
+            },
+            {
+              "it": 2135,
+              "mean_lp": -26.87,
+              "top4_rate": 0.0351
+            },
+            {
+              "it": 2196,
+              "mean_lp": -26.64,
+              "top4_rate": 0.04
+            },
+            {
+              "it": 2257,
+              "mean_lp": -26.84,
+              "top4_rate": 0.0362
+            },
+            {
+              "it": 2318,
+              "mean_lp": -28.42,
+              "top4_rate": 0.033
+            },
+            {
+              "it": 2379,
+              "mean_lp": -27.5,
+              "top4_rate": 0.0372
+            },
+            {
+              "it": 2440,
+              "mean_lp": -26.0,
+              "top4_rate": 0.05
+            },
+            {
+              "it": 2467,
+              "mean_lp": -27.17,
+              "top4_rate": 0.0367,
+              "win_rate": 0.0,
+              "two_star_rate": 0.4453
             }
           ],
           "latest_placement": {
-            "mean_lp": -28.58,
-            "top4_rate": 0.028
+            "mean_lp": -27.51,
+            "top4_rate": 0.0375
           },
           "behavior_points": [
             {
@@ -1778,180 +1778,50 @@
               }
             },
             {
-              "it": 244,
+              "it": 258,
               "six_axes": {
-                "overall": 49.3,
-                "axes": {
-                  "discipline": {
-                    "score": 21.9
-                  },
-                  "economy": {
-                    "score": 84.6
-                  },
-                  "pairs_and_traits": {
-                    "score": 39.5
-                  },
-                  "tier_and_items": {
-                    "score": 54.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 39.8
-                  },
-                  "ceiling_and_read": {
-                    "score": 55.8
-                  }
-                }
-              }
-            },
-            {
-              "it": 493,
-              "six_axes": {
-                "overall": 43.4,
-                "axes": {
-                  "discipline": {
-                    "score": 18.8
-                  },
-                  "economy": {
-                    "score": 72.9
-                  },
-                  "pairs_and_traits": {
-                    "score": 37.0
-                  },
-                  "tier_and_items": {
-                    "score": 49.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 39.6
-                  },
-                  "ceiling_and_read": {
-                    "score": 43.2
-                  }
-                }
-              }
-            },
-            {
-              "it": 735,
-              "six_axes": {
-                "overall": 42.2,
-                "axes": {
-                  "discipline": {
-                    "score": 16.7
-                  },
-                  "economy": {
-                    "score": 51.0
-                  },
-                  "pairs_and_traits": {
-                    "score": 48.5
-                  },
-                  "tier_and_items": {
-                    "score": 45.2
-                  },
-                  "diversity_and_meta": {
-                    "score": 53.6
-                  },
-                  "ceiling_and_read": {
-                    "score": 38.1
-                  }
-                }
-              }
-            },
-            {
-              "it": 970,
-              "six_axes": {
-                "overall": 41.0,
-                "axes": {
-                  "discipline": {
-                    "score": 8.3
-                  },
-                  "economy": {
-                    "score": 42.0
-                  },
-                  "pairs_and_traits": {
-                    "score": 50.8
-                  },
-                  "tier_and_items": {
-                    "score": 40.5
-                  },
-                  "diversity_and_meta": {
-                    "score": 40.9
-                  },
-                  "ceiling_and_read": {
-                    "score": 63.7
-                  }
-                }
-              }
-            },
-            {
-              "it": 1202,
-              "six_axes": {
-                "overall": 43.4,
+                "overall": 50.8,
                 "axes": {
                   "discipline": {
                     "score": 19.8
                   },
                   "economy": {
-                    "score": 47.3
+                    "score": 74.7
                   },
                   "pairs_and_traits": {
-                    "score": 58.7
+                    "score": 37.9
                   },
                   "tier_and_items": {
-                    "score": 46.9
+                    "score": 51.1
                   },
                   "diversity_and_meta": {
-                    "score": 31.0
+                    "score": 66.1
                   },
                   "ceiling_and_read": {
-                    "score": 56.5
+                    "score": 55.2
                   }
                 }
               }
             },
             {
-              "it": 1431,
+              "it": 520,
               "six_axes": {
-                "overall": 44.5,
+                "overall": 45.1,
                 "axes": {
                   "discipline": {
-                    "score": 19.8
+                    "score": 14.6
                   },
                   "economy": {
-                    "score": 44.8
+                    "score": 56.2
                   },
                   "pairs_and_traits": {
-                    "score": 57.1
+                    "score": 39.0
                   },
                   "tier_and_items": {
-                    "score": 52.9
+                    "score": 53.5
                   },
                   "diversity_and_meta": {
-                    "score": 49.3
-                  },
-                  "ceiling_and_read": {
-                    "score": 43.0
-                  }
-                }
-              }
-            },
-            {
-              "it": 1658,
-              "six_axes": {
-                "overall": 48.0,
-                "axes": {
-                  "discipline": {
-                    "score": 16.7
-                  },
-                  "economy": {
-                    "score": 30.7
-                  },
-                  "pairs_and_traits": {
-                    "score": 62.2
-                  },
-                  "tier_and_items": {
-                    "score": 52.4
-                  },
-                  "diversity_and_meta": {
-                    "score": 76.1
+                    "score": 57.2
                   },
                   "ceiling_and_read": {
                     "score": 49.9
@@ -1960,53 +1830,183 @@
               }
             },
             {
-              "it": 1887,
+              "it": 774,
               "six_axes": {
-                "overall": 42.2,
+                "overall": 41.2,
                 "axes": {
                   "discipline": {
-                    "score": 20.8
+                    "score": 14.6
                   },
                   "economy": {
-                    "score": 28.8
+                    "score": 44.9
                   },
                   "pairs_and_traits": {
-                    "score": 63.2
+                    "score": 52.5
                   },
                   "tier_and_items": {
-                    "score": 40.6
+                    "score": 41.2
                   },
                   "diversity_and_meta": {
-                    "score": 58.2
+                    "score": 34.7
                   },
                   "ceiling_and_read": {
-                    "score": 41.8
+                    "score": 59.4
                   }
                 }
               }
             },
             {
-              "it": 2343,
+              "it": 1021,
               "six_axes": {
-                "overall": 38.3,
+                "overall": 39.6,
                 "axes": {
                   "discipline": {
-                    "score": 21.9
+                    "score": 7.3
                   },
                   "economy": {
-                    "score": 42.9
+                    "score": 33.6
                   },
                   "pairs_and_traits": {
-                    "score": 65.2
+                    "score": 54.1
                   },
                   "tier_and_items": {
-                    "score": 38.9
+                    "score": 48.6
                   },
                   "diversity_and_meta": {
-                    "score": 30.8
+                    "score": 52.7
                   },
                   "ceiling_and_read": {
-                    "score": 30.1
+                    "score": 41.3
+                  }
+                }
+              }
+            },
+            {
+              "it": 1265,
+              "six_axes": {
+                "overall": 39.8,
+                "axes": {
+                  "discipline": {
+                    "score": 9.4
+                  },
+                  "economy": {
+                    "score": 42.8
+                  },
+                  "pairs_and_traits": {
+                    "score": 63.0
+                  },
+                  "tier_and_items": {
+                    "score": 42.7
+                  },
+                  "diversity_and_meta": {
+                    "score": 45.3
+                  },
+                  "ceiling_and_read": {
+                    "score": 35.4
+                  }
+                }
+              }
+            },
+            {
+              "it": 1505,
+              "six_axes": {
+                "overall": 41.0,
+                "axes": {
+                  "discipline": {
+                    "score": 11.4
+                  },
+                  "economy": {
+                    "score": 41.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 58.8
+                  },
+                  "tier_and_items": {
+                    "score": 41.6
+                  },
+                  "diversity_and_meta": {
+                    "score": 49.6
+                  },
+                  "ceiling_and_read": {
+                    "score": 43.0
+                  }
+                }
+              }
+            },
+            {
+              "it": 1746,
+              "six_axes": {
+                "overall": 41.8,
+                "axes": {
+                  "discipline": {
+                    "score": 16.7
+                  },
+                  "economy": {
+                    "score": 45.9
+                  },
+                  "pairs_and_traits": {
+                    "score": 60.6
+                  },
+                  "tier_and_items": {
+                    "score": 41.7
+                  },
+                  "diversity_and_meta": {
+                    "score": 33.7
+                  },
+                  "ceiling_and_read": {
+                    "score": 52.4
+                  }
+                }
+              }
+            },
+            {
+              "it": 1986,
+              "six_axes": {
+                "overall": 41.5,
+                "axes": {
+                  "discipline": {
+                    "score": 20.8
+                  },
+                  "economy": {
+                    "score": 43.3
+                  },
+                  "pairs_and_traits": {
+                    "score": 64.0
+                  },
+                  "tier_and_items": {
+                    "score": 49.3
+                  },
+                  "diversity_and_meta": {
+                    "score": 39.6
+                  },
+                  "ceiling_and_read": {
+                    "score": 31.8
+                  }
+                }
+              }
+            },
+            {
+              "it": 2468,
+              "six_axes": {
+                "overall": 36.0,
+                "axes": {
+                  "discipline": {
+                    "score": 18.8
+                  },
+                  "economy": {
+                    "score": 27.5
+                  },
+                  "pairs_and_traits": {
+                    "score": 63.2
+                  },
+                  "tier_and_items": {
+                    "score": 42.5
+                  },
+                  "diversity_and_meta": {
+                    "score": 31.5
+                  },
+                  "ceiling_and_read": {
+                    "score": 32.7
                   }
                 }
               }
@@ -2016,13 +2016,13 @@
           "latest_games": 24,
           "name": "m2_tx4l_league4v4",
           "latest_six_axes": {
-            "overall": 38.3,
+            "overall": 36.0,
             "axes": {
               "discipline": {
                 "name": "操作紀律",
                 "short": "操作紀律",
                 "desc": "越接近 100 代表越少無效買賣、重複上場或浪費免費重抽",
-                "score": 21.9,
+                "score": 18.8,
                 "covered": 4,
                 "total": 4
               },
@@ -2030,15 +2030,15 @@
                 "name": "經濟存錢",
                 "short": "經濟存錢",
                 "desc": "越接近 100 代表越懂存利息、控制前期節奏不亂刷",
-                "score": 42.9,
-                "covered": 5,
+                "score": 27.5,
+                "covered": 4,
                 "total": 5
               },
               "pairs_and_traits": {
                 "name": "湊星與羈絆",
                 "short": "湊星羈絆",
                 "desc": "越接近 100 代表越懂拿對子、追二星與拼出完整羈絆",
-                "score": 65.2,
+                "score": 63.2,
                 "covered": 6,
                 "total": 6
               },
@@ -2046,7 +2046,7 @@
                 "name": "裝備與高費",
                 "short": "裝備高費",
                 "desc": "越接近 100 代表越懂把對的裝備給對的定位，且不亂刷掉高費強牌",
-                "score": 38.9,
+                "score": 42.5,
                 "covered": 6,
                 "total": 7
               },
@@ -2054,7 +2054,7 @@
                 "name": "多樣與法陣",
                 "short": "多樣法陣",
                 "desc": "越接近 100 代表不死背單一公式，法裝起手能靈活轉法陣",
-                "score": 30.8,
+                "score": 31.5,
                 "covered": 5,
                 "total": 5
               },
@@ -2062,7 +2062,7 @@
                 "name": "上限與讀局",
                 "short": "上限讀局",
                 "desc": "越接近 100 代表會拉高人口拼高上限，且能辨別強弱主力並調整",
-                "score": 30.1,
+                "score": 32.7,
                 "covered": 6,
                 "total": 6
               }
@@ -2074,7 +2074,7 @@
                 "section": "discipline",
                 "key": "buy_sell_churn_per_game",
                 "label": "同回合買賣空轉（次/局）",
-                "value": 10.75,
+                "value": 11.2917,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2086,7 +2086,7 @@
                 "section": "discipline",
                 "key": "duplicate_board_slots_per_game",
                 "label": "無裝重複棋上場（次/局）",
-                "value": 7.2917,
+                "value": 8.1667,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2098,8 +2098,8 @@
                 "section": "discipline",
                 "key": "weaker_equipment_same_copy_per_game",
                 "label": "弱裝同星上場（次/局）",
-                "value": 0.125,
-                "score": 87.5,
+                "value": 0.25,
+                "score": 75.0,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "備戰席有同星且更多裝備的同棋卻上較弱那隻"
@@ -2110,7 +2110,7 @@
                 "section": "discipline",
                 "key": "unused_free_augment_reroll_per_game",
                 "label": "浪費免費強化重抽（次/局）",
-                "value": 2.8333,
+                "value": 2.5,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2122,7 +2122,7 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_30",
                 "label": "首達 30 金幣回合",
-                "value": 17.6818,
+                "value": 18.0476,
                 "score": 0.0,
                 "fmt": "round",
                 "higher_is_better": false,
@@ -2134,8 +2134,8 @@
                 "section": "economy",
                 "key": "avg_first_round_gold_50",
                 "label": "首達 50 金幣回合",
-                "value": 19.5556,
-                "score": 14.4,
+                "value": 20.0,
+                "score": 10.0,
                 "fmt": "round",
                 "higher_is_better": false,
                 "tip": "越早存到 50 金幣代表利息滾雪球越快"
@@ -2146,7 +2146,7 @@
                 "section": "economy",
                 "key": "stage2_safe_buy_per_available_round",
                 "label": "階段 2 不掉息買牌率",
-                "value": 3.3452,
+                "value": 2.6964,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -2158,8 +2158,8 @@
                 "section": "economy",
                 "key": "xp_before_monsters_lost_interest_per_game",
                 "label": "野怪前升等掉息（次/局）",
-                "value": 0.0,
-                "score": 100.0,
+                "value": null,
+                "score": null,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "打野怪前無意義按升等導致掉利息"
@@ -2170,7 +2170,7 @@
                 "section": "economy",
                 "key": "pre42_paid_reroll_per_game",
                 "label": "4-2 前付費刷牌（次/局）",
-                "value": 13.7083,
+                "value": 16.7083,
                 "score": 0.0,
                 "fmt": "num2",
                 "higher_is_better": false,
@@ -2182,8 +2182,8 @@
                 "section": "pairs_and_traits",
                 "key": "pair_safe_hit_rate",
                 "label": "對子安全命中率",
-                "value": 0.7056,
-                "score": 72.2,
+                "value": 0.707,
+                "score": 72.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "不掉息時看到對子主動買下的比例"
@@ -2194,7 +2194,7 @@
                 "section": "pairs_and_traits",
                 "key": "upgrade_2star_hit_rate",
                 "label": "聽牌追二星命中率",
-                "value": 0.9685,
+                "value": 0.9646,
                 "score": 100.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -2206,8 +2206,8 @@
                 "section": "pairs_and_traits",
                 "key": "stage32_two_star_ratio",
                 "label": "3-2 二星棋佔比",
-                "value": 0.446,
-                "score": 62.9,
+                "value": 0.4453,
+                "score": 62.8,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "3-2 回合場上二星棋子的比例"
@@ -2218,8 +2218,8 @@
                 "section": "pairs_and_traits",
                 "key": "trait_upgrade_hit_rate",
                 "label": "羈絆補位命中率",
-                "value": 0.5447,
-                "score": 56.4,
+                "value": 0.4628,
+                "score": 44.7,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "商店出現可湊新羈絆檔位棋子時買下的比例"
@@ -2230,8 +2230,8 @@
                 "section": "pairs_and_traits",
                 "key": "orphan_unit_rate",
                 "label": "無羈絆孤兒棋率",
-                "value": 0.1405,
-                "score": 63.5,
+                "value": 0.1467,
+                "score": 61.6,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "場上無裝且沒開任何共享羈絆的棋子比例"
@@ -2242,8 +2242,8 @@
                 "section": "pairs_and_traits",
                 "key": "avg_final_shared_traits",
                 "label": "終局有效羈絆數",
-                "value": 2.9583,
-                "score": 36.5,
+                "value": 3.0,
+                "score": 37.5,
                 "fmt": "num2",
                 "higher_is_better": true,
                 "tip": "終局場上啟動的共享羈絆總數"
@@ -2254,8 +2254,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ap_match_rate",
                 "label": "純法強裝備對位率",
-                "value": 0.0933,
-                "score": 5.4,
+                "value": 0.0513,
+                "score": 0.2,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純法強裝穿在法師身上的回合比例"
@@ -2266,8 +2266,8 @@
                 "section": "tier_and_items",
                 "key": "pure_ad_match_rate",
                 "label": "純物理裝備對位率",
-                "value": 0.1756,
-                "score": 15.7,
+                "value": 0.301,
+                "score": 31.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純物理裝穿在物理主力身上的回合比例"
@@ -2278,8 +2278,8 @@
                 "section": "tier_and_items",
                 "key": "pure_tank_match_rate",
                 "label": "純坦克裝備對位率",
-                "value": 0.7767,
-                "score": 90.8,
+                "value": 0.7422,
+                "score": 86.5,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "純防禦裝穿在坦克身上的回合比例"
@@ -2290,8 +2290,8 @@
                 "section": "tier_and_items",
                 "key": "four_cost_ap_equip_rate",
                 "label": "4 費法師接裝率",
-                "value": 0.0,
-                "score": 0.0,
+                "value": 0.1579,
+                "score": 14.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "買進 4 費法師後實際幫他配裝的比例"
@@ -2302,8 +2302,8 @@
                 "section": "tier_and_items",
                 "key": "avg_final_itemized_carry_cost_star",
                 "label": "終局持裝主力星費",
-                "value": 3.7917,
-                "score": 23.5,
+                "value": 3.8333,
+                "score": 24.2,
                 "fmt": "num2",
                 "higher_is_better": true,
                 "tip": "終局主裝備持有者的「費用 × 星等」"
@@ -2314,8 +2314,8 @@
                 "section": "tier_and_items",
                 "key": "reroll_buyable_4cost_per_game",
                 "label": "刷掉可買 4 費（次/局）",
-                "value": 1.2083,
-                "score": 98.1,
+                "value": 1.1667,
+                "score": 98.5,
                 "fmt": "num2",
                 "higher_is_better": false,
                 "tip": "商店有錢買 4 費卻直接刷掉的次數"
@@ -2338,7 +2338,7 @@
                 "section": "diversity_and_meta",
                 "key": "top4_effective_carry_diversity",
                 "label": "前四有效主力種數",
-                "value": 2.0,
+                "value": 1.0,
                 "score": 0.0,
                 "fmt": "num1",
                 "higher_is_better": true,
@@ -2350,8 +2350,8 @@
                 "section": "diversity_and_meta",
                 "key": "effective_carry_diversity",
                 "label": "整體有效主力種數",
-                "value": 8.485,
-                "score": 54.0,
+                "value": 8.997,
+                "score": 58.3,
                 "fmt": "num1",
                 "higher_is_better": true,
                 "tip": "所有對局的有效主力多樣性（熵指數）"
@@ -2362,8 +2362,8 @@
                 "section": "diversity_and_meta",
                 "key": "xayah_gnar_share",
                 "label": "剎雅／吶兒依賴率",
-                "value": 0.0417,
-                "score": 100.0,
+                "value": 0.125,
+                "score": 99.1,
                 "fmt": "pct",
                 "higher_is_better": false,
                 "tip": "終局主力為剎雅或吶兒的比例（越低越靈活）"
@@ -2386,7 +2386,7 @@
                 "section": "diversity_and_meta",
                 "key": "ap_carry_mean_lp",
                 "label": "法陣均分（LP）",
-                "value": -30.0,
+                "value": -32.5,
                 "score": 0.0,
                 "fmt": "lp",
                 "higher_is_better": true,
@@ -2398,8 +2398,8 @@
                 "section": "unlocks_and_cap",
                 "key": "unlocked_bought_rate",
                 "label": "解鎖卡購買轉化率",
-                "value": 0.7059,
-                "score": 100.0,
+                "value": 0.6094,
+                "score": 86.1,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "解鎖專屬卡後實際買進使用的比例"
@@ -2410,8 +2410,8 @@
                 "section": "unlocks_and_cap",
                 "key": "level_8_plus_rate",
                 "label": "上 8 人口比例",
-                "value": 0.625,
-                "score": 67.9,
+                "value": 0.4167,
+                "score": 38.1,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局達到 8 人口以上的比例"
@@ -2422,7 +2422,7 @@
                 "section": "unlocks_and_cap",
                 "key": "final_2star_4cost_rate",
                 "label": "終局二星 4 費比例",
-                "value": 0.0417,
+                "value": 0.0,
                 "score": 0.0,
                 "fmt": "pct",
                 "higher_is_better": true,
@@ -2434,8 +2434,8 @@
                 "section": "unlocks_and_cap",
                 "key": "final_5cost_rate",
                 "label": "終局五費比例",
-                "value": 0.125,
-                "score": 12.5,
+                "value": 0.1667,
+                "score": 19.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "終局場上有五費卡的比例"
@@ -2446,8 +2446,8 @@
                 "section": "combat_learning",
                 "key": "carry_pick_vs_lp_corr",
                 "label": "主力選用與均分相關度",
-                "value": -1.0,
-                "score": 0.0,
+                "value": -0.0214,
+                "score": 31.0,
                 "fmt": "corr",
                 "higher_is_better": true,
                 "tip": "越常選的主力是否真的越容易拿高分"
@@ -2458,8 +2458,8 @@
                 "section": "combat_learning",
                 "key": "low_damage_carry_adjusted_rate",
                 "label": "低傷主力調整率",
-                "value": 0.0,
-                "score": 0.0,
+                "value": 0.2,
+                "score": 21.4,
                 "fmt": "pct",
                 "higher_is_better": true,
                 "tip": "持裝主力連續低傷害後 2 回合內換人的比例"
@@ -2925,7 +2925,7 @@
                 "axis_name": "湊星與羈絆",
                 "fmt": "pct",
                 "prev_value": 0.4,
-                "cur_value": 0.9685,
+                "cur_value": 0.9646,
                 "prev_score": 15.4,
                 "cur_score": 100.0,
                 "delta_score": 84.6,
@@ -2937,10 +2937,10 @@
                 "axis_name": "湊星與羈絆",
                 "fmt": "pct",
                 "prev_value": 0.0,
-                "cur_value": 0.446,
+                "cur_value": 0.4453,
                 "prev_score": 0.0,
-                "cur_score": 62.9,
-                "delta_score": 62.9,
+                "cur_score": 62.8,
+                "delta_score": 62.8,
                 "tip": "3-2 回合場上二星棋子的比例"
               },
               {
@@ -2949,10 +2949,10 @@
                 "axis_name": "湊星與羈絆",
                 "fmt": "pct",
                 "prev_value": 0.3421,
-                "cur_value": 0.7056,
+                "cur_value": 0.707,
                 "prev_score": 20.3,
-                "cur_score": 72.2,
-                "delta_score": 51.9,
+                "cur_score": 72.4,
+                "delta_score": 52.1,
                 "tip": "不掉息時看到對子主動買下的比例"
               }
             ],
@@ -2962,7 +2962,7 @@
                 "label": "同回合買賣空轉（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 10.75,
+                "cur_value": 11.2917,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同回合買進又賣掉同一隻棋子的無效操作"
@@ -2972,7 +2972,7 @@
                 "label": "無裝重複棋上場（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 7.2917,
+                "cur_value": 8.1667,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "同棋子無意義重複佔格的回合數"
@@ -2982,7 +2982,7 @@
                 "label": "浪費免費強化重抽（次/局）",
                 "axis_name": "操作紀律",
                 "fmt": "num2",
-                "cur_value": 2.8333,
+                "cur_value": 2.5,
                 "cur_score": 0.0,
                 "delta_score": 0.0,
                 "tip": "有免費海克斯重抽卻未使用"
@@ -11401,7 +11401,7 @@
       }
     }
   ],
-  "games_per_hour": 32654.7,
+  "games_per_hour": 32683.4,
   "scorecard": {
     "campaign_id": "set19-silver-foundation-v1",
     "campaign_path": "/home/kojiek/projects/tft-goat-clean19-1214/config/active_campaign.json",
@@ -11419,7 +11419,7 @@
         "status": "GREEN",
         "metrics": {
           "ability_audit_errors": 0,
-          "games_per_hour": 32654.7
+          "games_per_hour": 32683.4
         },
         "thresholds": {
           "ability_audit_errors_max": 0
@@ -13309,209 +13309,259 @@
       "id": "live_m1_m1_tx3l_league4v4",
       "machine": "m1",
       "machine_name": "機器一（5090）",
-      "label": "機器一｜進行中・m1_tx3l_league4v4（近 231 局主C）",
+      "label": "機器一｜進行中・m1_tx3l_league4v4（近 232 局主C）",
       "kind": "live",
-      "games": 231,
+      "games": 232,
       "champion_stats": [
         {
           "champion": "DA_Senna19",
-          "games": 98,
-          "pick_rate": 0.4242,
-          "carry_rate": 0.4242,
+          "games": 94,
+          "pick_rate": 0.4052,
+          "carry_rate": 0.4052,
           "win_rate": 0.0,
-          "top4_rate": 0.0408,
-          "mean_lp": -23.37,
-          "lp_delta": 3.56
+          "top4_rate": 0.0851,
+          "mean_lp": -22.71,
+          "lp_delta": 3.88
         },
         {
           "champion": "DA_Xayah19",
-          "games": 40,
-          "pick_rate": 0.1732,
-          "carry_rate": 0.1732,
+          "games": 31,
+          "pick_rate": 0.1336,
+          "carry_rate": 0.1336,
           "win_rate": 0.0,
-          "top4_rate": 0.025,
-          "mean_lp": -28.12,
-          "lp_delta": -1.2
-        },
-        {
-          "champion": "DA_Jinx19",
-          "games": 16,
-          "pick_rate": 0.0693,
-          "carry_rate": 0.0693,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -30.62,
-          "lp_delta": -3.7
+          "top4_rate": 0.0323,
+          "mean_lp": -27.58,
+          "lp_delta": -0.99
         },
         {
           "champion": "DA_Varus19",
-          "games": 15,
-          "pick_rate": 0.0649,
-          "carry_rate": 0.0649,
+          "games": 19,
+          "pick_rate": 0.0819,
+          "carry_rate": 0.0819,
           "win_rate": 0.0,
-          "top4_rate": 0.0667,
-          "mean_lp": -21.33,
-          "lp_delta": 5.59
+          "top4_rate": 0.1053,
+          "mean_lp": -21.05,
+          "lp_delta": 5.54
+        },
+        {
+          "champion": "DA_Jinx19",
+          "games": 17,
+          "pick_rate": 0.0733,
+          "carry_rate": 0.0733,
+          "win_rate": 0.0,
+          "top4_rate": 0.0588,
+          "mean_lp": -24.12,
+          "lp_delta": 2.48
+        },
+        {
+          "champion": "DA_Renekton19",
+          "games": 9,
+          "pick_rate": 0.0388,
+          "carry_rate": 0.0388,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -31.67,
+          "lp_delta": -5.07
+        },
+        {
+          "champion": "DA_Shyvana19",
+          "games": 7,
+          "pick_rate": 0.0302,
+          "carry_rate": 0.0302,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -25.71,
+          "lp_delta": 0.88
         },
         {
           "champion": "DA_Braum19",
-          "games": 7,
-          "pick_rate": 0.0303,
-          "carry_rate": 0.0303,
-          "win_rate": 0.0,
-          "top4_rate": 0.1429,
-          "mean_lp": -27.86,
-          "lp_delta": -0.93
-        },
-        {
-          "champion": "DA_Syndra19",
           "games": 6,
-          "pick_rate": 0.026,
-          "carry_rate": 0.026,
+          "pick_rate": 0.0259,
+          "carry_rate": 0.0259,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -39.17,
-          "lp_delta": -12.24
+          "mean_lp": -34.17,
+          "lp_delta": -7.57
         },
         {
-          "champion": "DA_Nunu19",
+          "champion": "DA_Sett19",
           "games": 5,
           "pick_rate": 0.0216,
           "carry_rate": 0.0216,
           "win_rate": 0.0,
-          "top4_rate": 0.2,
-          "mean_lp": -23.0,
-          "lp_delta": 3.93
+          "top4_rate": 0.0,
+          "mean_lp": -33.0,
+          "lp_delta": -6.41
         },
         {
-          "champion": "DA_Nasus19",
+          "champion": "DA_Syndra19",
           "games": 5,
           "pick_rate": 0.0216,
           "carry_rate": 0.0216,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -37.0,
-          "lp_delta": -10.07
-        },
-        {
-          "champion": "DA_Yuumi19",
-          "games": 4,
-          "pick_rate": 0.0173,
-          "carry_rate": 0.0173,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -38.75,
-          "lp_delta": -11.82
-        },
-        {
-          "champion": "DA_Renekton19",
-          "games": 3,
-          "pick_rate": 0.013,
-          "carry_rate": 0.013,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -23.33,
-          "lp_delta": 3.59
-        },
-        {
-          "champion": "DA_Olaf19",
-          "games": 3,
-          "pick_rate": 0.013,
-          "carry_rate": 0.013,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -33.33,
-          "lp_delta": -6.41
+          "lp_delta": -10.41
         },
         {
           "champion": "DA_Yorick19",
-          "games": 3,
-          "pick_rate": 0.013,
-          "carry_rate": 0.013,
+          "games": 5,
+          "pick_rate": 0.0216,
+          "carry_rate": 0.0216,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -35.0,
-          "lp_delta": -8.07
-        },
-        {
-          "champion": "DA_Draven19",
-          "games": 3,
-          "pick_rate": 0.013,
-          "carry_rate": 0.013,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -35.0,
-          "lp_delta": -8.07
-        },
-        {
-          "champion": "DA_Sett19",
-          "games": 2,
-          "pick_rate": 0.0087,
-          "carry_rate": 0.0087,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 16.93
-        },
-        {
-          "champion": "DA_Katarina19",
-          "games": 2,
-          "pick_rate": 0.0087,
-          "carry_rate": 0.0087,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -25.0,
-          "lp_delta": 1.93
+          "mean_lp": -37.0,
+          "lp_delta": -10.41
         },
         {
           "champion": "DA_Illaoi19",
+          "games": 4,
+          "pick_rate": 0.0172,
+          "carry_rate": 0.0172,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -26.25,
+          "lp_delta": 0.34
+        },
+        {
+          "champion": "DA_Nunu19",
+          "games": 4,
+          "pick_rate": 0.0172,
+          "carry_rate": 0.0172,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -26.25,
+          "lp_delta": 0.34
+        },
+        {
+          "champion": "DA_Ashe19",
+          "games": 4,
+          "pick_rate": 0.0172,
+          "carry_rate": 0.0172,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -28.75,
+          "lp_delta": -2.16
+        },
+        {
+          "champion": "DA_Draven19",
+          "games": 4,
+          "pick_rate": 0.0172,
+          "carry_rate": 0.0172,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -35.0,
+          "lp_delta": -8.41
+        },
+        {
+          "champion": "DA_Lucian19",
+          "games": 4,
+          "pick_rate": 0.0172,
+          "carry_rate": 0.0172,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -41.25,
+          "lp_delta": -14.66
+        },
+        {
+          "champion": "DA_Kaisa19",
           "games": 2,
-          "pick_rate": 0.0087,
-          "carry_rate": 0.0087,
+          "pick_rate": 0.0086,
+          "carry_rate": 0.0086,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -32.5,
+          "lp_delta": -5.91
+        },
+        {
+          "champion": "DA_Ekko19",
+          "games": 2,
+          "pick_rate": 0.0086,
+          "carry_rate": 0.0086,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -37.5,
-          "lp_delta": -10.57
+          "lp_delta": -10.91
         },
         {
-          "champion": "DA_Seraphine19_Indie",
+          "champion": "DA_Gragas19",
           "games": 2,
-          "pick_rate": 0.0087,
-          "carry_rate": 0.0087,
+          "pick_rate": 0.0086,
+          "carry_rate": 0.0086,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -18.07
+          "lp_delta": -18.41
         },
         {
-          "champion": "DA_Vi19",
+          "champion": "DA_Galio19",
           "games": 1,
           "pick_rate": 0.0043,
           "carry_rate": 0.0043,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 16.93
+          "mean_lp": -20.0,
+          "lp_delta": 6.59
         },
         {
-          "champion": "DA_Garen19",
+          "champion": "DA_Aurora19",
           "games": 1,
           "pick_rate": 0.0043,
           "carry_rate": 0.0043,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 16.93
+          "mean_lp": -30.0,
+          "lp_delta": -3.41
         },
         {
-          "champion": "DA_Shyvana19",
+          "champion": "DA_Rell19",
           "games": 1,
           "pick_rate": 0.0043,
           "carry_rate": 0.0043,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 16.93
+          "mean_lp": -30.0,
+          "lp_delta": -3.41
+        },
+        {
+          "champion": "DA_Olaf19",
+          "games": 1,
+          "pick_rate": 0.0043,
+          "carry_rate": 0.0043,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -18.41
+        },
+        {
+          "champion": "DA_Katarina19",
+          "games": 1,
+          "pick_rate": 0.0043,
+          "carry_rate": 0.0043,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -18.41
+        },
+        {
+          "champion": "DA_Nasus19",
+          "games": 1,
+          "pick_rate": 0.0043,
+          "carry_rate": 0.0043,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -18.41
+        },
+        {
+          "champion": "DA_MissFortune19",
+          "games": 1,
+          "pick_rate": 0.0043,
+          "carry_rate": 0.0043,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -18.41
         },
         {
           "champion": "DA_Nidalee19",
@@ -13520,118 +13570,8 @@
           "carry_rate": 0.0043,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -3.07
-        },
-        {
-          "champion": "DA_Lucian19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -3.07
-        },
-        {
-          "champion": "DA_Ashe19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -3.07
-        },
-        {
-          "champion": "DA_BaronNashor19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -3.07
-        },
-        {
-          "champion": "DA_Gragas19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -3.07
-        },
-        {
-          "champion": "DA_19_Ahri",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Qiyana19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Kaisa19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Ekko19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Malzahar19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Ziggs19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
-        },
-        {
-          "champion": "DA_Zoe19",
-          "games": 1,
-          "pick_rate": 0.0043,
-          "carry_rate": 0.0043,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -18.07
+          "lp_delta": -18.41
         }
       ]
     },
@@ -13639,149 +13579,149 @@
       "id": "live_m2_m2_tx4l_league4v4",
       "machine": "m2",
       "machine_name": "機器二（5090）",
-      "label": "機器二｜進行中・m2_tx4l_league4v4（近 238 局主C）",
+      "label": "機器二｜進行中・m2_tx4l_league4v4（近 239 局主C）",
       "kind": "live",
-      "games": 238,
+      "games": 239,
       "champion_stats": [
         {
-          "champion": "DA_Nasus19",
-          "games": 61,
-          "pick_rate": 0.2563,
-          "carry_rate": 0.2563,
+          "champion": "DA_Senna19",
+          "games": 58,
+          "pick_rate": 0.2427,
+          "carry_rate": 0.2427,
           "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -27.46,
-          "lp_delta": 1.15
+          "top4_rate": 0.0345,
+          "mean_lp": -25.6,
+          "lp_delta": 2.68
         },
         {
-          "champion": "DA_Senna19",
-          "games": 41,
-          "pick_rate": 0.1723,
-          "carry_rate": 0.1723,
+          "champion": "DA_Nasus19",
+          "games": 48,
+          "pick_rate": 0.2008,
+          "carry_rate": 0.2008,
           "win_rate": 0.0,
-          "top4_rate": 0.0976,
-          "mean_lp": -23.41,
-          "lp_delta": 5.2
+          "top4_rate": 0.0417,
+          "mean_lp": -29.48,
+          "lp_delta": -1.19
         },
         {
           "champion": "DA_Samira19",
-          "games": 21,
-          "pick_rate": 0.0882,
-          "carry_rate": 0.0882,
+          "games": 32,
+          "pick_rate": 0.1339,
+          "carry_rate": 0.1339,
           "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -32.14,
-          "lp_delta": -3.53
-        },
-        {
-          "champion": "DA_Katarina19",
-          "games": 14,
-          "pick_rate": 0.0588,
-          "carry_rate": 0.0588,
-          "win_rate": 0.0,
-          "top4_rate": 0.0714,
-          "mean_lp": -32.86,
-          "lp_delta": -4.24
+          "top4_rate": 0.0625,
+          "mean_lp": -29.38,
+          "lp_delta": -1.09
         },
         {
           "champion": "DA_Xayah19",
+          "games": 21,
+          "pick_rate": 0.0879,
+          "carry_rate": 0.0879,
+          "win_rate": 0.0,
+          "top4_rate": 0.0952,
+          "mean_lp": -28.57,
+          "lp_delta": -0.29
+        },
+        {
+          "champion": "DA_Katarina19",
           "games": 13,
-          "pick_rate": 0.0546,
-          "carry_rate": 0.0546,
-          "win_rate": 0.0,
-          "top4_rate": 0.0769,
-          "mean_lp": -30.77,
-          "lp_delta": -2.16
-        },
-        {
-          "champion": "DA_Jax19",
-          "games": 11,
-          "pick_rate": 0.0462,
-          "carry_rate": 0.0462,
+          "pick_rate": 0.0544,
+          "carry_rate": 0.0544,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -30.0,
-          "lp_delta": -1.39
+          "mean_lp": -26.15,
+          "lp_delta": 2.13
         },
         {
-          "champion": "DA_Yone19",
+          "champion": "DA_Kayn19",
           "games": 8,
-          "pick_rate": 0.0336,
-          "carry_rate": 0.0336,
+          "pick_rate": 0.0335,
+          "carry_rate": 0.0335,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -21.25,
-          "lp_delta": 7.36
+          "mean_lp": -32.5,
+          "lp_delta": -4.22
         },
         {
           "champion": "DA_Kennen19",
           "games": 8,
-          "pick_rate": 0.0336,
-          "carry_rate": 0.0336,
+          "pick_rate": 0.0335,
+          "carry_rate": 0.0335,
           "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -35.0,
-          "lp_delta": -6.39
+          "top4_rate": 0.125,
+          "mean_lp": -33.12,
+          "lp_delta": -4.84
         },
         {
-          "champion": "DA_Evelynn19",
-          "games": 4,
-          "pick_rate": 0.0168,
-          "carry_rate": 0.0168,
+          "champion": "DA_Yone19",
+          "games": 7,
+          "pick_rate": 0.0293,
+          "carry_rate": 0.0293,
           "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -26.25,
-          "lp_delta": 2.36
+          "top4_rate": 0.1429,
+          "mean_lp": -22.14,
+          "lp_delta": 6.14
         },
         {
-          "champion": "DA_Viego19",
-          "games": 4,
-          "pick_rate": 0.0168,
-          "carry_rate": 0.0168,
+          "champion": "DA_TwistedFate19",
+          "games": 5,
+          "pick_rate": 0.0209,
+          "carry_rate": 0.0209,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -27.5,
-          "lp_delta": 1.11
+          "mean_lp": -27.0,
+          "lp_delta": 1.28
         },
         {
-          "champion": "DA_Lux19",
-          "games": 4,
-          "pick_rate": 0.0168,
-          "carry_rate": 0.0168,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -37.5,
-          "lp_delta": -8.89
-        },
-        {
-          "champion": "DA_Kayn19",
-          "games": 4,
-          "pick_rate": 0.0168,
-          "carry_rate": 0.0168,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -41.25,
-          "lp_delta": -12.64
-        },
-        {
-          "champion": "DA_Lillia19",
+          "champion": "DA_Graves19",
           "games": 3,
           "pick_rate": 0.0126,
           "carry_rate": 0.0126,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -31.67,
-          "lp_delta": -3.05
+          "mean_lp": -13.33,
+          "lp_delta": 14.95
+        },
+        {
+          "champion": "DA_Nunu19",
+          "games": 2,
+          "pick_rate": 0.0084,
+          "carry_rate": 0.0084,
+          "win_rate": 0.0,
+          "top4_rate": 0.5,
+          "mean_lp": -5.0,
+          "lp_delta": 23.28
+        },
+        {
+          "champion": "DA_Varus19",
+          "games": 2,
+          "pick_rate": 0.0084,
+          "carry_rate": 0.0084,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -10.0,
+          "lp_delta": 18.28
+        },
+        {
+          "champion": "DA_Yasuo19",
+          "games": 2,
+          "pick_rate": 0.0084,
+          "carry_rate": 0.0084,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -20.0,
+          "lp_delta": 8.28
         },
         {
           "champion": "DA_Syndra19",
-          "games": 3,
-          "pick_rate": 0.0126,
-          "carry_rate": 0.0126,
+          "games": 2,
+          "pick_rate": 0.0084,
+          "carry_rate": 0.0084,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "mean_lp": -27.5,
+          "lp_delta": 0.78
         },
         {
           "champion": "DA_Vi19",
@@ -13789,59 +13729,19 @@
           "pick_rate": 0.0084,
           "carry_rate": 0.0084,
           "win_rate": 0.0,
-          "top4_rate": 0.5,
-          "mean_lp": 0.0,
-          "lp_delta": 28.61
-        },
-        {
-          "champion": "DA_Amumu19",
-          "games": 2,
-          "pick_rate": 0.0084,
-          "carry_rate": 0.0084,
-          "win_rate": 0.0,
-          "top4_rate": 0.5,
-          "mean_lp": -17.5,
-          "lp_delta": 11.11
-        },
-        {
-          "champion": "DA_Camille19",
-          "games": 2,
-          "pick_rate": 0.0084,
-          "carry_rate": 0.0084,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -25.0,
-          "lp_delta": 3.61
-        },
-        {
-          "champion": "DA_Renekton19",
-          "games": 2,
-          "pick_rate": 0.0084,
-          "carry_rate": 0.0084,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -25.0,
-          "lp_delta": 3.61
-        },
-        {
-          "champion": "DA_Graves19",
-          "games": 2,
-          "pick_rate": 0.0084,
-          "carry_rate": 0.0084,
-          "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -30.0,
-          "lp_delta": -1.39
+          "lp_delta": -1.72
         },
         {
-          "champion": "DA_Mel19",
+          "champion": "DA_Nidalee19",
           "games": 2,
           "pick_rate": 0.0084,
           "carry_rate": 0.0084,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -32.5,
-          "lp_delta": -3.89
+          "lp_delta": -4.22
         },
         {
           "champion": "DA_Yuumi19",
@@ -13850,18 +13750,28 @@
           "carry_rate": 0.0084,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -37.5,
-          "lp_delta": -8.89
+          "mean_lp": -32.5,
+          "lp_delta": -4.22
         },
         {
-          "champion": "DA_19_Ahri",
+          "champion": "DA_Karthus19",
           "games": 2,
           "pick_rate": 0.0084,
           "carry_rate": 0.0084,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -37.5,
-          "lp_delta": -8.89
+          "lp_delta": -9.22
+        },
+        {
+          "champion": "DA_Aurora19",
+          "games": 2,
+          "pick_rate": 0.0084,
+          "carry_rate": 0.0084,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -16.72
         },
         {
           "champion": "DA_Draven19",
@@ -13871,7 +13781,7 @@
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
           "champion": "DA_Ezreal19",
@@ -13881,87 +13791,17 @@
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_Nidalee19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 1.0,
-          "mean_lp": 10.0,
-          "lp_delta": 38.61
-        },
-        {
-          "champion": "DA_RenataGlasc19",
+          "champion": "DA_Jhin19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_Yasuo19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_Pyke19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_Aurora19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_Qiyana19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_LeeSin19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -10.0,
-          "lp_delta": 18.61
-        },
-        {
-          "champion": "DA_Kayle19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -20.0,
-          "lp_delta": 8.61
+          "lp_delta": 18.28
         },
         {
           "champion": "DA_KSante19",
@@ -13970,48 +13810,58 @@
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
+          "mean_lp": -10.0,
+          "lp_delta": 18.28
+        },
+        {
+          "champion": "DA_Lucian19",
+          "games": 1,
+          "pick_rate": 0.0042,
+          "carry_rate": 0.0042,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
           "mean_lp": -20.0,
-          "lp_delta": 8.61
+          "lp_delta": 8.28
         },
         {
-          "champion": "DA_Shyvana19",
+          "champion": "DA_Rakan19",
+          "games": 1,
+          "pick_rate": 0.0042,
+          "carry_rate": 0.0042,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -20.0,
+          "lp_delta": 8.28
+        },
+        {
+          "champion": "DA_Ekko19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -30.0,
-          "lp_delta": -1.39
+          "lp_delta": -1.72
         },
         {
-          "champion": "DA_Kaisa19",
+          "champion": "DA_Evelynn19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -30.0,
-          "lp_delta": -1.39
+          "lp_delta": -1.72
         },
         {
-          "champion": "DA_Nunu19",
+          "champion": "DA_RenataGlasc19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -16.39
-        },
-        {
-          "champion": "DA_Malzahar19",
-          "games": 1,
-          "pick_rate": 0.0042,
-          "carry_rate": 0.0042,
-          "win_rate": 0.0,
-          "top4_rate": 0.0,
-          "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "mean_lp": -30.0,
+          "lp_delta": -1.72
         },
         {
           "champion": "DA_Ziggs19",
@@ -14021,57 +13871,67 @@
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_Karthus19",
+          "champion": "DA_Lillia19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_Varus19",
+          "champion": "DA_Mel19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_Ashe19",
+          "champion": "DA_Qiyana19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_MissFortune19",
+          "champion": "DA_Jinx19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
         },
         {
-          "champion": "DA_Zoe19",
+          "champion": "DA_Olaf19",
           "games": 1,
           "pick_rate": 0.0042,
           "carry_rate": 0.0042,
           "win_rate": 0.0,
           "top4_rate": 0.0,
           "mean_lp": -45.0,
-          "lp_delta": -16.39
+          "lp_delta": -16.72
+        },
+        {
+          "champion": "DA_Alune19",
+          "games": 1,
+          "pick_rate": 0.0042,
+          "carry_rate": 0.0042,
+          "win_rate": 0.0,
+          "top4_rate": 0.0,
+          "mean_lp": -45.0,
+          "lp_delta": -16.72
         }
       ]
     },
