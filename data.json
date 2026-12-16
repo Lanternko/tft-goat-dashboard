@@ -1,6 +1,6 @@
 {
   "title": "TFT-GOAT 六維驗收儀表板",
-  "generated_at": "2026-12-17 06:58:14 (UTC+8)",
+  "generated_at": "2026-12-17 07:28:13 (UTC+8)",
   "runs": [
     {
       "id": "m1",
@@ -10,14 +10,14 @@
       "name": "機器一（5090）",
       "status": "已停止",
       "is_training": false,
-      "log_age_sec": 3008,
+      "log_age_sec": 4808,
       "gpu": {
         "util_pct": 0,
         "mem_used_mb": 145,
         "mem_total_mb": 32607
       },
       "latest_it": 3253,
-      "games_per_hour": 17344.7,
+      "games_per_hour": 15640.6,
       "arms": [
         {
           "id": "m1_tx3l_league4v4",
@@ -1505,14 +1505,14 @@
       "name": "機器二（5090）",
       "status": "已停止",
       "is_training": false,
-      "log_age_sec": 2950,
+      "log_age_sec": 4750,
       "gpu": {
         "util_pct": 0,
         "mem_used_mb": 87,
         "mem_total_mb": 32607
       },
       "latest_it": 2878,
-      "games_per_hour": 15343.5,
+      "games_per_hour": 13849.0,
       "arms": [
         {
           "id": "m2_tx4l_league4v4",
@@ -11401,7 +11401,7 @@
       }
     }
   ],
-  "games_per_hour": 32688.2,
+  "games_per_hour": 29489.6,
   "scorecard": {
     "campaign_id": "set19-silver-foundation-v1",
     "campaign_path": "/home/kojiek/projects/tft-goat-clean19-1214/config/active_campaign.json",
@@ -11419,7 +11419,7 @@
         "status": "GREEN",
         "metrics": {
           "ability_audit_errors": 0,
-          "games_per_hour": 32688.2
+          "games_per_hour": 29489.6
         },
         "thresholds": {
           "ability_audit_errors_max": 0
