@@ -1,6 +1,6 @@
 {
   "title": "TFT-GOAT 六維驗收儀表板",
-  "generated_at": "2026-12-19 14:58:23 (UTC+8)",
+  "generated_at": "2026-12-19 15:28:20 (UTC+8)",
   "runs": [
     {
       "id": "m1",
@@ -10,10 +10,10 @@
       "name": "機器一（5090）",
       "status": "已停止",
       "is_training": false,
-      "log_age_sec": 155517,
+      "log_age_sec": 157315,
       "gpu": {
-        "util_pct": 100,
-        "mem_used_mb": 15741,
+        "util_pct": 56,
+        "mem_used_mb": 15037,
         "mem_total_mb": 32607
       },
       "latest_it": 2343,
@@ -5933,9 +5933,9 @@
       "name": "機器二（5090）",
       "status": "已停止",
       "is_training": false,
-      "log_age_sec": 138298,
+      "log_age_sec": 140098,
       "gpu": {
-        "util_pct": 80,
+        "util_pct": 28,
         "mem_used_mb": 14967,
         "mem_total_mb": 32607
       },
